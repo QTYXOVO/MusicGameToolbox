@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# ChartConstant files
+src/ChartConstant/check_id_correspondence.py
+src/ChartConstant/example.json
+src/ChartConstant/process_arcade_data.py
+src/ChartConstant/songlist.json
+src/ChartConstant/assets/

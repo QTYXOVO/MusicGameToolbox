@@ -1,0 +1,4043 @@
+{
+    "version": "6.10.9",
+    "sayonarahatsukoi": [
+        {
+            "name": "Sayonara Hatsukoi",
+            "artist": "REDSHiFT",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "lostcivilization": [
+        {
+            "name": "Lost Civilization",
+            "artist": "Laur vs CK",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "goodtek": [
+        {
+            "name": "GOODTEK (Arcaea Edit)",
+            "artist": "EBIMAYO",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "viyella": [
+        {
+            "name": "cry of viyella",
+            "artist": "Laur",
+            "pack": "core",
+            "anotherName": {}
+        }
+    ],
+    "rise": [
+        {
+            "name": "Rise",
+            "artist": "Combatplayer",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "lucifer": [
+        {
+            "name": "Lucifer",
+            "artist": "chitose",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "fairytale": [
+        {
+            "name": "Fairytale",
+            "artist": "chitose",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "hearditsaid": [
+        {
+            "name": "I've heard it said",
+            "artist": "Combatplayer",
+            "pack": "core",
+            "anotherName": {}
+        }
+    ],
+    "babaroque": [
+        {
+            "name": "Babaroque",
+            "artist": "cYsmix",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "memoryfactory": [
+        {
+            "name": "memoryfactory.lzh",
+            "artist": "Frums",
+            "pack": "core",
+            "anotherName": {}
+        }
+    ],
+    "snowwhite": [
+        {
+            "name": "Snow White",
+            "artist": "Puru",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "relentless": [
+        {
+            "name": "Relentless",
+            "artist": "Akira Complex",
+            "pack": "core",
+            "anotherName": {}
+        }
+    ],
+    "shadesoflight": [
+        {
+            "name": "Shades of Light in a Transcendent Realm",
+            "artist": "ak+q",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "vexaria": [
+        {
+            "name": "Vexaria",
+            "artist": "ak+q",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "essenceoftwilight": [
+        {
+            "name": "Essence of Twilight",
+            "artist": "ak+q",
+            "pack": "core",
+            "anotherName": {}
+        }
+    ],
+    "qualia": [
+        {
+            "name": "qualia -ideaesthesia-",
+            "artist": "nitro",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "pragmatism": [
+        {
+            "name": "PRAGMATISM",
+            "artist": "Laur",
+            "pack": "core",
+            "anotherName": {}
+        }
+    ],
+    "sheriruth": [
+        {
+            "name": "Sheriruth",
+            "artist": "Team Grimoire",
+            "pack": "core",
+            "anotherName": {}
+        }
+    ],
+    "lumia": [
+        {
+            "name": "Lumia",
+            "artist": "sky_delta",
+            "pack": "core",
+            "anotherName": {}
+        }
+    ],
+    "dement": [
+        {
+            "name": "Dement ~after legend~",
+            "artist": "Cosmograph",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "dandelion": [
+        {
+            "name": "Dandelion",
+            "artist": "Farhan",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "anokumene": [
+        {
+            "name": "Anökumene",
+            "artist": "Jun Kuroda",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "infinityheaven": [
+        {
+            "name": "Infinity Heaven",
+            "artist": "HyuN",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "partyvinyl": [
+        {
+            "name": "Party Vinyl",
+            "artist": "モリモリあつし",
+            "pack": "shiawase",
+            "anotherName": {}
+        }
+    ],
+    "flashback": [
+        {
+            "name": "Flashback",
+            "artist": "ARForest",
+            "pack": "shiawase",
+            "anotherName": {}
+        }
+    ],
+    "flyburg": [
+        {
+            "name": "Flyburg and Endroll",
+            "artist": "アリスシャッハと魔法の楽団",
+            "pack": "shiawase",
+            "anotherName": {}
+        }
+    ],
+    "nirvluce": [
+        {
+            "name": "Nirv lucE",
+            "artist": "しーけー",
+            "pack": "shiawase",
+            "anotherName": {}
+        }
+    ],
+    "paradise": [
+        {
+            "name": "Paradise",
+            "artist": "Sound Souler",
+            "pack": "shiawase",
+            "anotherName": {}
+        }
+    ],
+    "brandnewworld": [
+        {
+            "name": "Brand new world",
+            "artist": "U-ske",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "dataerror": [
+        {
+            "name": "DataErr0r",
+            "artist": "Cosmograph",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "crosssoul": [
+        {
+            "name": "CROSS†SOUL",
+            "artist": "HyuN feat. Syepias",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "yourvoiceso": [
+        {
+            "name": "Your voice so... feat. Such",
+            "artist": "PSYQUI",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "chronostasis": [
+        {
+            "name": "Chronostasis",
+            "artist": "黒皇帝",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "kanagawa": [
+        {
+            "name": "Kanagawa Cyber Culvert",
+            "artist": "南ゆに",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "moonlightofsandcastle": [
+        {
+            "name": "Moonlight of Sand Castle",
+            "artist": "旅人E",
+            "pack": "dynamix",
+            "anotherName": {}
+        }
+    ],
+    "reconstruction": [
+        {
+            "name": "REconstruction",
+            "artist": "Ryazan",
+            "pack": "dynamix",
+            "anotherName": {}
+        }
+    ],
+    "evoltex": [
+        {
+            "name": "Evoltex (poppi'n mix)",
+            "artist": "Arch vs n3pu",
+            "pack": "dynamix",
+            "anotherName": {}
+        }
+    ],
+    "oracle": [
+        {
+            "name": "Oracle",
+            "artist": "TQ☆",
+            "pack": "dynamix",
+            "anotherName": {}
+        }
+    ],
+    "aterlbus": [
+        {
+            "name": "αterlβus",
+            "artist": "Aoi",
+            "pack": "dynamix",
+            "anotherName": {}
+        }
+    ],
+    "clotho": [
+        {
+            "name": "Clotho and the stargazer",
+            "artist": "しーけー",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "impurebird": [
+        {
+            "name": "Impure Bird",
+            "artist": "MIssionary",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "ignotus": [
+        {
+            "name": "Ignotus",
+            "artist": "ak+q",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "lethaeus": [
+        {
+            "name": "Lethaeus",
+            "artist": "Silentroom",
+            "pack": "mirai",
+            "anotherName": {}
+        }
+    ],
+    "romancewars": [
+        {
+            "name": "Romance Wars",
+            "artist": "U-ske (feat. lueur)",
+            "pack": "mirai",
+            "anotherName": {}
+        }
+    ],
+    "blossoms": [
+        {
+            "name": "Blossoms",
+            "artist": "T2Kazuya",
+            "pack": "mirai",
+            "anotherName": {}
+        }
+    ],
+    "moonheart": [
+        {
+            "name": "Moonheart",
+            "artist": "翡乃イスカ",
+            "pack": "mirai",
+            "anotherName": {}
+        }
+    ],
+    "genesis": [
+        {
+            "name": "Genesis",
+            "artist": "Iris",
+            "pack": "mirai",
+            "anotherName": {}
+        }
+    ],
+    "harutopia": [
+        {
+            "name": "Harutopia ~Utopia of Spring~",
+            "artist": "A-zu-ra",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "auxesia": [
+        {
+            "name": "Auxesia",
+            "artist": "ginkiha",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "rabbitintheblackroom": [
+        {
+            "name": "Rabbit In The Black Room",
+            "artist": "Rabbit House",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "modelista": [
+        {
+            "name": "Modelista",
+            "artist": "HiTECH NINJA",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "soundwitch": [
+        {
+            "name": "SOUNDWiTCH",
+            "artist": "HATE",
+            "pack": "yugamu",
+            "anotherName": {}
+        }
+    ],
+    "trappola": [
+        {
+            "name": "trappola bewitching",
+            "artist": "gmtn.",
+            "pack": "yugamu",
+            "anotherName": {}
+        }
+    ],
+    "iconoclast": [
+        {
+            "name": "Iconoclast",
+            "artist": "Yamajet",
+            "pack": "yugamu",
+            "anotherName": {}
+        }
+    ],
+    "conflict": [
+        {
+            "name": "conflict",
+            "artist": "siromaru + cranky",
+            "pack": "yugamu",
+            "anotherName": {}
+        }
+    ],
+    "axiumcrisis": [
+        {
+            "name": "Axium Crisis",
+            "artist": "ak+q",
+            "pack": "yugamu",
+            "anotherName": {}
+        }
+    ],
+    "grievouslady": [
+        {
+            "name": "Grievous Lady",
+            "artist": "Team Grimoire vs Laur",
+            "pack": "yugamu",
+            "anotherName": {}
+        }
+    ],
+    "dreaminattraction": [
+        {
+            "name": "Dreamin' Attraction!!",
+            "artist": "翡乃イスカ",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "redandblue": [
+        {
+            "name": "Red and Blue",
+            "artist": "Silentroom",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "onelastdrive": [
+        {
+            "name": "One Last Drive",
+            "artist": "REDSHiFT",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "surrender": [
+        {
+            "name": "Surrender",
+            "artist": "void",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "yozakurafubuki": [
+        {
+            "name": "Yosakura Fubuki",
+            "artist": "A.SAKA",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "cyanine": [
+        {
+            "name": "cyanine",
+            "artist": "jioyi",
+            "pack": "lanota",
+            "anotherName": {}
+        }
+    ],
+    "dreamgoeson": [
+        {
+            "name": "Dream goes on",
+            "artist": "Tiny Minim",
+            "pack": "lanota",
+            "anotherName": {}
+        }
+    ],
+    "journey": [
+        {
+            "name": "Journey",
+            "artist": "ARForest",
+            "pack": "lanota",
+            "anotherName": {}
+        }
+    ],
+    "specta": [
+        {
+            "name": "Specta",
+            "artist": "Junk",
+            "pack": "lanota",
+            "anotherName": {}
+        }
+    ],
+    "quon": [
+        {
+            "name": "Quon",
+            "artist": "Feryquitous",
+            "pack": "lanota",
+            "anotherName": {}
+        }
+    ],
+    "syro": [
+        {
+            "name": "Syro",
+            "artist": "Mitomoro",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "reinvent": [
+        {
+            "name": "Reinvent",
+            "artist": "Sound Souler",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "silentrush": [
+        {
+            "name": "Silent Rush",
+            "artist": "Soleily",
+            "pack": "nijuusei",
+            "anotherName": {}
+        }
+    ],
+    "singularity": [
+        {
+            "name": "Singularity",
+            "artist": "ETIA.",
+            "pack": "nijuusei",
+            "anotherName": {}
+        }
+    ],
+    "memoryforest": [
+        {
+            "name": "Memory Forest",
+            "artist": "ETIA.",
+            "pack": "nijuusei",
+            "anotherName": {}
+        }
+    ],
+    "strongholds": [
+        {
+            "name": "Strongholds",
+            "artist": "Yooh",
+            "pack": "nijuusei",
+            "anotherName": {}
+        }
+    ],
+    "nexttoyou": [
+        {
+            "name": "next to you",
+            "artist": "uma feat. 橘花音",
+            "pack": "nijuusei",
+            "anotherName": {}
+        }
+    ],
+    "metallicpunisher": [
+        {
+            "name": "Metallic Punisher",
+            "artist": "INNOCENT NOIZE",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "blaster": [
+        {
+            "name": "Blaster",
+            "artist": "Massive New Krew",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "guardina": [
+        {
+            "name": "γuarδina",
+            "artist": "Aoi",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "carminescythe": [
+        {
+            "name": "carmine:scythe",
+            "artist": "かゆき",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "bethere": [
+        {
+            "name": "Be There",
+            "artist": "PSYQUI",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "cyberneciacatharsis": [
+        {
+            "name": "Cybernecia Catharsis",
+            "artist": "Tanchiky",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "callmyname": [
+        {
+            "name": "Call My Name feat. Yukacco",
+            "artist": "Mameyudoufu",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "inkarusi": [
+        {
+            "name": "inkar-usi",
+            "artist": "DIA",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "mazenine": [
+        {
+            "name": "Maze No.9",
+            "artist": "アリスシャッハと魔法の楽団",
+            "pack": "rei",
+            "anotherName": {}
+        }
+    ],
+    "themessage": [
+        {
+            "name": "The Message",
+            "artist": "Jun Kuroda",
+            "pack": "rei",
+            "anotherName": {}
+        }
+    ],
+    "sulfur": [
+        {
+            "name": "Sulfur",
+            "artist": "ぺのれり",
+            "pack": "rei",
+            "anotherName": {}
+        }
+    ],
+    "halcyon": [
+        {
+            "name": "Halcyon",
+            "artist": "xi",
+            "pack": "rei",
+            "anotherName": {}
+        }
+    ],
+    "etherstrike": [
+        {
+            "name": "Ether Strike",
+            "artist": "Akira Complex",
+            "pack": "rei",
+            "anotherName": {}
+        }
+    ],
+    "fractureray": [
+        {
+            "name": "Fracture Ray",
+            "artist": "Sakuzyo",
+            "pack": "rei",
+            "anotherName": {}
+        }
+    ],
+    "suomi": [
+        {
+            "name": "Suomi",
+            "artist": "Aire",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "bookmaker": [
+        {
+            "name": "Bookmaker (2D Version)",
+            "artist": "Kobaryo",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "darakunosono": [
+        {
+            "name": "Illegal Paradise",
+            "artist": "gmtn. (witch's slave)",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "dropdead": [
+        {
+            "name": "dropdead",
+            "artist": "Frums",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "fallensquare": [
+        {
+            "name": "Fallensquare",
+            "artist": "Silentroom",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "nhelv": [
+        {
+            "name": "Nhelv",
+            "artist": "Silentroom",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "espebranch": [
+        {
+            "name": "LunarOrbit -believe in the Espebranch road-",
+            "artist": "Apo11o program ft. 大瀬良あい",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "purgatorium": [
+        {
+            "name": "Purgatorium",
+            "artist": "お月さま交響曲",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "hikari": [
+        {
+            "name": "Hikari",
+            "artist": "THB",
+            "pack": "tonesphere",
+            "anotherName": {}
+        }
+    ],
+    "stager": [
+        {
+            "name": "STAGER (ALL STAGE CLEAR)",
+            "artist": "Ras",
+            "pack": "tonesphere",
+            "anotherName": {}
+        }
+    ],
+    "hallofmirrors": [
+        {
+            "name": "Hall of Mirrors",
+            "artist": "Sta",
+            "pack": "tonesphere",
+            "anotherName": {}
+        }
+    ],
+    "linearaccelerator": [
+        {
+            "name": "Linear Accelerator",
+            "artist": "THE SHAFT",
+            "pack": "tonesphere",
+            "anotherName": {}
+        }
+    ],
+    "tiferet": [
+        {
+            "name": "Tiferet",
+            "artist": "xi + Sta",
+            "pack": "tonesphere",
+            "anotherName": {}
+        }
+    ],
+    "alexandrite": [
+        {
+            "name": "Alexandrite",
+            "artist": "WAiKURO",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "rugie": [
+        {
+            "name": "Rugie",
+            "artist": "Feryquitous feat.Sennzai",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "astraltale": [
+        {
+            "name": "Astral tale",
+            "artist": "Noah",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "phantasia": [
+        {
+            "name": "Phantasia",
+            "artist": "Yunosuke",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "empireofwinter": [
+        {
+            "name": "Empire of Winter",
+            "artist": "Street",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "merlin": [
+        {
+            "name": "MERLIN",
+            "artist": "REDALiCE",
+            "pack": "groovecoaster",
+            "anotherName": {}
+        }
+    ],
+    "dxfullmetal": [
+        {
+            "name": "DX Choseinou Full Metal Shojo",
+            "artist": "IOSYS TRAX (uno with.ちよこ)",
+            "pack": "groovecoaster",
+            "anotherName": {}
+        }
+    ],
+    "omakeno": [
+        {
+            "name": "OMAKENO Stroke",
+            "artist": "t+pazolite",
+            "pack": "groovecoaster",
+            "anotherName": {}
+        }
+    ],
+    "scarletlance": [
+        {
+            "name": "Scarlet Lance",
+            "artist": "MASAKI (ZUNTATA)",
+            "pack": "groovecoaster",
+            "anotherName": {}
+        }
+    ],
+    "ouroboros": [
+        {
+            "name": "ouroboros -twin stroke of the end-",
+            "artist": "Cranky VS MASAKI",
+            "pack": "groovecoaster",
+            "anotherName": {}
+        }
+    ],
+    "libertas": [
+        {
+            "name": "Libertas",
+            "artist": "Zekk",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "solitarydream": [
+        {
+            "name": "Solitary Dream",
+            "artist": "ak+q feat. Sennzai",
+            "pack": "core",
+            "anotherName": {}
+        }
+    ],
+    "antithese": [
+        {
+            "name": "Antithese",
+            "artist": "Blacklolita",
+            "pack": "zettai",
+            "anotherName": {}
+        }
+    ],
+    "corruption": [
+        {
+            "name": "Corruption",
+            "artist": "3R2",
+            "pack": "zettai",
+            "anotherName": {}
+        }
+    ],
+    "blackterritory": [
+        {
+            "name": "Black Territory",
+            "artist": "DJ Myosuke",
+            "pack": "zettai",
+            "anotherName": {}
+        }
+    ],
+    "viciousheroism": [
+        {
+            "name": "Vicious Heroism",
+            "artist": "Kobaryo",
+            "pack": "zettai",
+            "anotherName": {}
+        }
+    ],
+    "cyaegha": [
+        {
+            "name": "Cyaegha",
+            "artist": "USAO",
+            "pack": "zettai",
+            "anotherName": {}
+        }
+    ],
+    "revixy": [
+        {
+            "name": "ReviXy",
+            "artist": "ikaruga_nex",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "grimheart": [
+        {
+            "name": "Grimheart",
+            "artist": "Puru",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "vector": [
+        {
+            "name": "VECTOЯ",
+            "artist": "WHITEFISTS",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "supernova": [
+        {
+            "name": "SUPERNOVA",
+            "artist": "BACO",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "dottodot": [
+        {
+            "name": "Dot to Dot feat. shully",
+            "artist": "Mameyudoufu",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "garakuta": [
+        {
+            "name": "Garakuta Doll Play",
+            "artist": "t+pazolite",
+            "pack": "chunithm",
+            "anotherName": {}
+        }
+    ],
+    "ikazuchi": [
+        {
+            "name": "Ikazuchi",
+            "artist": "光吉猛修",
+            "pack": "chunithm",
+            "anotherName": {}
+        }
+    ],
+    "worldvanquisher": [
+        {
+            "name": "World Vanquisher",
+            "artist": "void (Mournfinale)",
+            "pack": "chunithm",
+            "anotherName": {}
+        }
+    ],
+    "dreadnought": [
+        {
+            "name": "Dreadnought",
+            "artist": "Mastermind (xi + nora2r)",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "particlearts": [
+        {
+            "name": "",
+            "artist": "",
+            "pack": "",
+            "anotherName": {}
+        }
+    ],
+    "vindication": [
+        {
+            "name": "Vindication",
+            "artist": "Laur",
+            "pack": "prelude",
+            "anotherName": {}
+        }
+    ],
+    "heavensdoor": [
+        {
+            "name": "Heavensdoor",
+            "artist": "LeaF",
+            "pack": "prelude",
+            "anotherName": {}
+        }
+    ],
+    "ringedgenesis": [
+        {
+            "name": "Ringed Genesis",
+            "artist": "Edelritter",
+            "pack": "prelude",
+            "anotherName": {}
+        }
+    ],
+    "chelsea": [
+        {
+            "name": "Chelsea",
+            "artist": "7mai",
+            "pack": "omatsuri",
+            "anotherName": {}
+        }
+    ],
+    "aiueoon": [
+        {
+            "name": "AI[UE]OON",
+            "artist": "MYUKKE.",
+            "pack": "omatsuri",
+            "anotherName": {}
+        }
+    ],
+    "melodyoflove": [
+        {
+            "name": "A Wandering Melody of Love",
+            "artist": "からとPαnchii少年 feat.はるの",
+            "pack": "omatsuri",
+            "anotherName": {}
+        }
+    ],
+    "tiemedowngently": [
+        {
+            "name": "Tie me down gently",
+            "artist": "溝口ゆうま feat. 大瀬良あい",
+            "pack": "omatsuri",
+            "anotherName": {}
+        }
+    ],
+    "valhallazero": [
+        {
+            "name": "Valhalla:0",
+            "artist": "Juggernaut.",
+            "pack": "omatsuri",
+            "anotherName": {}
+        }
+    ],
+    "mirzam": [
+        {
+            "name": "Mirzam",
+            "artist": "Aoi vs. siqlo",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "diode": [
+        {
+            "name": "Diode",
+            "artist": "Kolaa",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "freefall": [
+        {
+            "name": "FREEF4LL",
+            "artist": "YUKIYANAGI",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "gloryroad": [
+        {
+            "name": "GLORY：ROAD",
+            "artist": "uma vs. モリモリあつし",
+            "pack": "shiawase",
+            "anotherName": {}
+        }
+    ],
+    "monochromeprincess": [
+        {
+            "name": "Monochrome Princess",
+            "artist": "polysha",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "heavenlycaress": [
+        {
+            "name": "Heavenly caress",
+            "artist": "Noah",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "senkyou": [
+        {
+            "name": "Senkyou",
+            "artist": "MYTK",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "filament": [
+        {
+            "name": "Filament",
+            "artist": "Puru",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "avantraze": [
+        {
+            "name": "Avant Raze",
+            "artist": "Sampling Masters MEGA",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "battlenoone": [
+        {
+            "name": "BATTLE NO.1",
+            "artist": "TANO*C Sound Team",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "laqryma": [
+        {
+            "name": "La'qryma of the Wasteland",
+            "artist": "DJ Noriken",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "einherjar": [
+        {
+            "name": "Einherjar Joker",
+            "artist": "DJ Genki vs Gram",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "izana": [
+        {
+            "name": "IZANA",
+            "artist": "t+pazolite vs P*Light",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "saikyostronger": [
+        {
+            "name": "SAIKYO STRONGER",
+            "artist": "REDALiCE vs USAO",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "worldexecuteme": [
+        {
+            "name": "world.execute(me);",
+            "artist": "Mili",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "blrink": [
+        {
+            "name": "BLRINK",
+            "artist": "Sta",
+            "pack": "prelude",
+            "anotherName": {}
+        }
+    ],
+    "oblivia": [
+        {
+            "name": "Oblivia",
+            "artist": "Saiph",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "amygdata": [
+        {
+            "name": "amygdata",
+            "artist": "nitro",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "corpssansorganes": [
+        {
+            "name": "corps-sans-organes",
+            "artist": "cybermiso",
+            "pack": "mirai",
+            "anotherName": {}
+        }
+    ],
+    "equilibrium": [
+        {
+            "name": "Equilibrium",
+            "artist": "Maozon",
+            "pack": "vs",
+            "anotherName": {}
+        }
+    ],
+    "antagonism": [
+        {
+            "name": "Antagonism",
+            "artist": "Yooh vs. siromaru",
+            "pack": "vs",
+            "anotherName": {}
+        }
+    ],
+    "lostdesire": [
+        {
+            "name": "Lost Desire",
+            "artist": "Powerless feat. Sennzai",
+            "pack": "vs",
+            "anotherName": {}
+        }
+    ],
+    "dantalion": [
+        {
+            "name": "Dantalion",
+            "artist": "Team Grimoire",
+            "pack": "vs",
+            "anotherName": {}
+        }
+    ],
+    "ifi": [
+        {
+            "name": "#1f1e33",
+            "artist": "かめりあ(EDP)",
+            "pack": "vs",
+            "anotherName": {}
+        }
+    ],
+    "tempestissimo": [
+        {
+            "name": "Tempestissimo",
+            "artist": "t+pazolite",
+            "pack": "vs",
+            "anotherName": {}
+        }
+    ],
+    "arcahv": [
+        {
+            "name": "Arcahv",
+            "artist": "Feryquitous",
+            "pack": "vs",
+            "anotherName": {}
+        }
+    ],
+    "altale": [
+        {
+            "name": "Altale",
+            "artist": "Sakuzyo",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "givemeanightmare": [
+        {
+            "name": "Give Me a Nightmare",
+            "artist": "アリスシャッハと魔法の楽団",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "blacklotus": [
+        {
+            "name": "Black Lotus",
+            "artist": "wa.",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "gekka": [
+        {
+            "name": "Gekka (Short Version)",
+            "artist": "Nhato",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "vividtheory": [
+        {
+            "name": "Vivid Theory",
+            "artist": "ak+q",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "onefr": [
+        {
+            "name": "1F√",
+            "artist": "WHITEFISTS",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "scarletcage": [
+        {
+            "name": "Scarlet Cage",
+            "artist": "Daisuke Kurosawa",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "faintlight": [
+        {
+            "name": "Faint Light (Arcaea Edit)",
+            "artist": "Taishi",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "feelssoright": [
+        {
+            "name": "Feels So Right feat. Renko",
+            "artist": "Mysteka",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "teriqma": [
+        {
+            "name": "Teriqma",
+            "artist": "owl＊tree",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "mahoroba": [
+        {
+            "name": "MAHOROBA",
+            "artist": "Zekk",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "badtek": [
+        {
+            "name": "BADTEK",
+            "artist": "EBIMAYO",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "maliciousmischance": [
+        {
+            "name": "Malicious Mischance",
+            "artist": "s-don",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "gothiveofra": [
+        {
+            "name": "Got hive of Ra",
+            "artist": "E.G.G.",
+            "pack": "groovecoaster",
+            "anotherName": {}
+        }
+    ],
+    "buchigireberserker": [
+        {
+            "name": "BUCHiGiRE Berserker",
+            "artist": "REDALiCE vs MASAKI",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "galaxyfriends": [
+        {
+            "name": "Galaxy Friends",
+            "artist": "Kobaryo",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "crossover": [
+        {
+            "name": "CROSS†OVER",
+            "artist": "HyuN feat. LyuU",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "xeraphinite": [
+        {
+            "name": "Xeraphinite",
+            "artist": "BlackY",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "lapis": [
+        {
+            "name": "Lapis",
+            "artist": "SHIKI",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "xanatos": [
+        {
+            "name": "Xanatos",
+            "artist": "Tatsh",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "purpleverse": [
+        {
+            "name": "Purple Verse",
+            "artist": "Hommarju",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "alicealamode": [
+        {
+            "name": "Alice à la mode",
+            "artist": "Masanori Akita",
+            "pack": "alice",
+            "anotherName": {}
+        }
+    ],
+    "eccentrictale": [
+        {
+            "name": "Eccentric Tale",
+            "artist": "Yamajet",
+            "pack": "alice",
+            "anotherName": {}
+        }
+    ],
+    "alicessuitcase": [
+        {
+            "name": "Alice's Suitcase",
+            "artist": "Endorfin.",
+            "pack": "alice",
+            "anotherName": {}
+        }
+    ],
+    "jump": [
+        {
+            "name": "Jump",
+            "artist": "Rasmus Faber",
+            "pack": "alice",
+            "anotherName": {}
+        }
+    ],
+    "felis": [
+        {
+            "name": "Felis",
+            "artist": "M2U",
+            "pack": "alice",
+            "anotherName": {}
+        }
+    ],
+    "besideyou": [
+        {
+            "name": "Beside You",
+            "artist": "江口孝宏",
+            "pack": "alice_append_1",
+            "anotherName": {}
+        }
+    ],
+    "heartjackin": [
+        {
+            "name": "Heart Jackin'",
+            "artist": "Yu_Asahina",
+            "pack": "alice_append_1",
+            "anotherName": {}
+        }
+    ],
+    "toaliceliddell": [
+        {
+            "name": "To: Alice Liddell",
+            "artist": "モリモリあつし",
+            "pack": "alice_append_1",
+            "anotherName": {}
+        }
+    ],
+    "lazyaddiction": [
+        {
+            "name": "Lazy Addiction",
+            "artist": "sky_delta",
+            "pack": "ongeki",
+            "anotherName": {}
+        }
+    ],
+    "dazzlehop": [
+        {
+            "name": "Dazzle hop",
+            "artist": "Sampling Masters MEGA",
+            "pack": "ongeki",
+            "anotherName": {}
+        }
+    ],
+    "viyellastears": [
+        {
+            "name": "Viyella's Tears",
+            "artist": "Laur",
+            "pack": "ongeki",
+            "anotherName": {}
+        }
+    ],
+    "omegafour": [
+        {
+            "name": "ω4",
+            "artist": "穴山大輔 VS 光吉猛修 VS Kai",
+            "pack": "ongeki",
+            "anotherName": {}
+        }
+    ],
+    "aprilshowers": [
+        {
+            "name": "April showers",
+            "artist": "cubesato",
+            "pack": "maimai",
+            "anotherName": {}
+        }
+    ],
+    "seventhsense": [
+        {
+            "name": "7thSense",
+            "artist": "削除",
+            "pack": "maimai",
+            "anotherName": {}
+        }
+    ],
+    "oshamascramble": [
+        {
+            "name": "Oshama Scramble!",
+            "artist": "t+pazolite",
+            "pack": "maimai",
+            "anotherName": {}
+        }
+    ],
+    "amazingmightyyyy": [
+        {
+            "name": "AMAZING MIGHTYYYY!!!!",
+            "artist": "WAiKURO",
+            "pack": "maimai",
+            "anotherName": {}
+        }
+    ],
+    "climax": [
+        {
+            "name": "Climax",
+            "artist": "USAO",
+            "pack": "chunithm_append_1",
+            "anotherName": {}
+        }
+    ],
+    "lastcelebration": [
+        {
+            "name": "Last Celebration",
+            "artist": "Laur vs CK",
+            "pack": "chunithm_append_1",
+            "anotherName": {}
+        }
+    ],
+    "gou": [
+        {
+            "name": "Misdeed -la bonté de Dieu et l'origine du mal-",
+            "artist": "光吉猛修 VS 穴山大輔",
+            "pack": "chunithm_append_1",
+            "anotherName": {}
+        }
+    ],
+    "glow": [
+        {
+            "name": "Glow",
+            "artist": "SPACELECTRO",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "attraqtia": [
+        {
+            "name": "AttraqtiA",
+            "artist": "かめりあ",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "enchantedlove": [
+        {
+            "name": "enchanted love",
+            "artist": "linear ring",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "take": [
+        {
+            "name": "Bamboo",
+            "artist": "立秋 feat.ちょこ",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "gimmedablood": [
+        {
+            "name": "GIMME DA BLOOD",
+            "artist": "C-Show",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "bassline": [
+        {
+            "name": "Can I Friend You on Bassbook? Lol",
+            "artist": "かめりあ feat. ななひら",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "lifeispiano": [
+        {
+            "name": "Life is PIANO",
+            "artist": "Junk",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "paperwitch": [
+        {
+            "name": "Paper Witch",
+            "artist": "Yu-dachi",
+            "pack": "observer",
+            "anotherName": {}
+        }
+    ],
+    "crystalgravity": [
+        {
+            "name": "Crystal Gravity",
+            "artist": "Tanchiky vs. siromaru",
+            "pack": "observer",
+            "anotherName": {}
+        }
+    ],
+    "farawaylight": [
+        {
+            "name": "Far Away Light",
+            "artist": "technoplanet feat. はるの & 黒沢ダイスケ",
+            "pack": "observer",
+            "anotherName": {}
+        }
+    ],
+    "loschen": [
+        {
+            "name": "Löschen",
+            "artist": "BlackY feat. Risa Yuzuki",
+            "pack": "observer",
+            "anotherName": {}
+        }
+    ],
+    "aegleseeker": [
+        {
+            "name": "Aegleseeker",
+            "artist": "Silentroom vs Frums",
+            "pack": "observer",
+            "anotherName": {}
+        }
+    ],
+    "coastalhighway": [
+        {
+            "name": "Coastal Highway",
+            "artist": "Glitch Droids",
+            "pack": "observer_append_1",
+            "anotherName": {}
+        }
+    ],
+    "odysseia": [
+        {
+            "name": "ΟΔΥΣΣΕΙΑ",
+            "artist": "Sober Bear",
+            "pack": "observer_append_1",
+            "anotherName": {}
+        }
+    ],
+    "overwhelm": [
+        {
+            "name": "Overwhelm",
+            "artist": "xi",
+            "pack": "observer_append_1",
+            "anotherName": {}
+        }
+    ],
+    "vandalism": [
+        {
+            "name": "Vandalism",
+            "artist": "Ashrount",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "turbocharger": [
+        {
+            "name": "Turbocharger",
+            "artist": "A/I",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "theultimacy": [
+        {
+            "name": "THE ULTIMACY",
+            "artist": "aran vs Massive New Krew",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "rekkaresonance": [
+        {
+            "name": "REKKA RESONANCE",
+            "artist": "REDALiCE vs Kobaryo",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "kyogenkigo": [
+        {
+            "name": "False Embellishment",
+            "artist": "影虎。 & ikaruga_nex",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "hivemind": [
+        {
+            "name": "HIVEMIND",
+            "artist": "かたぎり",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "seclusion": [
+        {
+            "name": "Seclusion",
+            "artist": "Laur feat. Sennzai",
+            "pack": "observer",
+            "anotherName": {}
+        }
+    ],
+    "smallcloud": [
+        {
+            "name": "Small Cloud Sugar Candy",
+            "artist": "テヅカ x Aoi feat.桃雛なの",
+            "pack": "observer_append_2",
+            "anotherName": {}
+        }
+    ],
+    "alterale": [
+        {
+            "name": "AlterAle",
+            "artist": "Arik Kau Delay (アラ＆かゆき＆でり）",
+            "pack": "observer_append_2",
+            "anotherName": {}
+        }
+    ],
+    "divinelight": [
+        {
+            "name": "Divine Light of Myriad",
+            "artist": "yoho",
+            "pack": "observer_append_2",
+            "anotherName": {}
+        }
+    ],
+    "mazymetroplex": [
+        {
+            "name": "Mazy Metroplex",
+            "artist": "aran",
+            "pack": "wacca",
+            "anotherName": {}
+        }
+    ],
+    "quonwacca": [
+        {
+            "name": "Quon",
+            "artist": "DJ Noriken",
+            "pack": "wacca",
+            "anotherName": {}
+        }
+    ],
+    "withu": [
+        {
+            "name": "with U",
+            "artist": "t+pazolite & Massive New Krew feat. リリィ(CV:青木志貴)",
+            "pack": "wacca",
+            "anotherName": {}
+        }
+    ],
+    "genocider": [
+        {
+            "name": "GENOCIDER",
+            "artist": "DJ Myosuke",
+            "pack": "wacca",
+            "anotherName": {}
+        }
+    ],
+    "letyoudivermx": [
+        {
+            "name": "Let you DIVE! (nitro rmx)",
+            "artist": "nitro (lowiro)",
+            "pack": "wacca",
+            "anotherName": {}
+        }
+    ],
+    "sheriruthrmx": [
+        {
+            "name": "Sheriruth (Laur Remix)",
+            "artist": "Laur",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "eveninginscarlet": [
+        {
+            "name": "Evening in Scarlet",
+            "artist": "Freezer feat.妃苺",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "bluecomet": [
+        {
+            "name": "blue comet",
+            "artist": "ああああ",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "energysynergymatrix": [
+        {
+            "name": "ENERGY SYNERGY MATRIX",
+            "artist": "Tanchiky",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "gengaozo": [
+        {
+            "name": "G e n g a o z o",
+            "artist": "-45",
+            "pack": "extend",
+            "anotherName": {}
+        }
+    ],
+    "goldenslaughterer": [
+        {
+            "name": "goldenslaughterer",
+            "artist": "zts",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "lastendconductor": [
+        {
+            "name": "lastendconductor",
+            "artist": "zts",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "redolentshape": [
+        {
+            "name": "Redolent Shape",
+            "artist": "Sanaas",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "cosmica": [
+        {
+            "name": "Cosmica",
+            "artist": "Nhato",
+            "pack": "nijuusei_append_1",
+            "anotherName": {}
+        }
+    ],
+    "ascent": [
+        {
+            "name": "Ascent",
+            "artist": "TANUKI",
+            "pack": "nijuusei_append_1",
+            "anotherName": {}
+        }
+    ],
+    "livefastdieyoung": [
+        {
+            "name": "Live Fast Die Young",
+            "artist": "anubasu-anubasu",
+            "pack": "nijuusei_append_1",
+            "anotherName": {}
+        }
+    ],
+    "summerfireworks": [
+        {
+            "name": "Summer Fireworks of Love",
+            "artist": "karatoPαnchii feat.はるの",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "firstsnow": [
+        {
+            "name": "First Snow",
+            "artist": "黒魔",
+            "pack": "dividedheart",
+            "anotherName": {}
+        }
+    ],
+    "bluerose": [
+        {
+            "name": "Blue Rose",
+            "artist": "Cosmograph",
+            "pack": "dividedheart",
+            "anotherName": {}
+        }
+    ],
+    "blockedlibrary": [
+        {
+            "name": "Blocked Library",
+            "artist": "影虎。",
+            "pack": "dividedheart",
+            "anotherName": {}
+        }
+    ],
+    "neokosmo": [
+        {
+            "name": "nέο κόsmo",
+            "artist": "ak+q × Street",
+            "pack": "dividedheart",
+            "anotherName": {}
+        }
+    ],
+    "lightningscrew": [
+        {
+            "name": "Lightning Screw",
+            "artist": "HiTECH NINJA",
+            "pack": "dividedheart",
+            "anotherName": {}
+        }
+    ],
+    "lightsofmuse": [
+        {
+            "name": "Lights of Muse",
+            "artist": "Ayatsugu_Otowa",
+            "pack": "musedash",
+            "anotherName": {}
+        }
+    ],
+    "finalstep": [
+        {
+            "name": "Final Step!",
+            "artist": "Lime",
+            "pack": "musedash",
+            "anotherName": {}
+        }
+    ],
+    "akinokagerou": [
+        {
+            "name": "Haze of Autumn",
+            "artist": "karatoPαnchii feat.はるの",
+            "pack": "musedash",
+            "anotherName": {}
+        }
+    ],
+    "medusa": [
+        {
+            "name": "Medusa",
+            "artist": "HiTECH NINJA",
+            "pack": "musedash",
+            "anotherName": {}
+        }
+    ],
+    "init": [
+        {
+            "name": "init()",
+            "artist": "kamome sano",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "internetoverdose": [
+        {
+            "name": "INTERNET OVERDOSE",
+            "artist": "Aiobahn feat. KOTOKO",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "sakurafubuki": [
+        {
+            "name": "Sakura Fubuki",
+            "artist": "Street",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "nulctrl": [
+        {
+            "name": "NULCTRL",
+            "artist": "Silentroom",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "macromod": [
+        {
+            "name": "Macrocosmic Modulation",
+            "artist": "JAKAZiD",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "neowings": [
+        {
+            "name": "NEO WINGS",
+            "artist": "SOUND HOLIC feat. Nana Takahashi",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "kissinglucifer": [
+        {
+            "name": "Kissing Lucifer",
+            "artist": "ETIA.",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "avril": [
+        {
+            "name": "Ävril -Flicka i krans-",
+            "artist": "Rigël Theatre",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "aurgelmir": [
+        {
+            "name": "Aurgelmir",
+            "artist": "溝口ゆうま feat. 大瀬良あい",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "headbonkache": [
+        {
+            "name": "Head BONK ache",
+            "artist": "saaa ft. MC iwata Bros.",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "ddd": [
+        {
+            "name": "DDD",
+            "artist": "はがね",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "prism": [
+        {
+            "name": "Prism",
+            "artist": "bermei.inazawa ft. Chata",
+            "pack": "lanota_append_1",
+            "anotherName": {}
+        }
+    ],
+    "protoflicker": [
+        {
+            "name": "Protoflicker",
+            "artist": "Silentroom",
+            "pack": "lanota_append_1",
+            "anotherName": {}
+        }
+    ],
+    "stasis": [
+        {
+            "name": "Stasis",
+            "artist": "Maozon",
+            "pack": "lanota_append_1",
+            "anotherName": {}
+        }
+    ],
+    "picopicotranslation": [
+        {
+            "name": "PICO-Pico-Translation!",
+            "artist": "t+pazolite,ななひら,Cranky,Pico*",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "nekonote": [
+        {
+            "name": "Dancin' on a Cat's Paw",
+            "artist": "Ino(chronoize)",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "mu": [
+        {
+            "name": "μ",
+            "artist": "Frums",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "sanskia": [
+        {
+            "name": "san skia",
+            "artist": "ユアミトス",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "altair": [
+        {
+            "name": "Altair (feat. *spiLa*)",
+            "artist": "kamome sano & you",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "mukishitsu": [
+        {
+            "name": "Redraw the Colorless World",
+            "artist": "MisomyL",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "trapcrow": [
+        {
+            "name": "Trap Crow",
+            "artist": "Puru",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "pupa": [
+        {
+            "name": "PUPA",
+            "artist": "モリモリあつし",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "defection": [
+        {
+            "name": "Defection",
+            "artist": "TeddyLoid feat. DELTA",
+            "pack": "finale",
+            "anotherName": {}
+        }
+    ],
+    "infinitestrife": [
+        {
+            "name": "Infinite Strife,",
+            "artist": "BlackYooh vs. siromaru",
+            "pack": "finale",
+            "anotherName": {}
+        }
+    ],
+    "worldender": [
+        {
+            "name": "World Ender",
+            "artist": "sasakure.UK × TJ.hangneil",
+            "pack": "finale",
+            "anotherName": {}
+        }
+    ],
+    "pentiment": [
+        {
+            "name": "Pentiment",
+            "artist": "Nothing But Requiem with Museo",
+            "pack": "finale",
+            "anotherName": {}
+        }
+    ],
+    "arcanaeden": [
+        {
+            "name": "Arcana Eden",
+            "artist": "Team Grimoire vs Sakuzyo vs Laur",
+            "pack": "finale",
+            "anotherName": {}
+        }
+    ],
+    "testify": [
+        {
+            "name": "Testify",
+            "artist": "void (Mournfinale) feat. 星熊南巫",
+            "pack": "finale",
+            "anotherName": {}
+        }
+    ],
+    "lovelessdress": [
+        {
+            "name": "Loveless Dress",
+            "artist": "かねこちはる",
+            "pack": "epilogue",
+            "anotherName": {}
+        }
+    ],
+    "last": [
+        {
+            "name": "Last",
+            "artist": "onoken",
+            "pack": "epilogue",
+            "anotherName": {}
+        }
+    ],
+    "lasteternity": [
+        {
+            "name": "Last | Eternity",
+            "artist": "onoken",
+            "pack": "epilogue",
+            "anotherName": {}
+        }
+    ],
+    "callimakarma": [
+        {
+            "name": "Callima Karma",
+            "artist": "t+pazolite vs Feryquitous",
+            "pack": "epilogue",
+            "anotherName": {}
+        }
+    ],
+    "kokoro": [
+        {
+            "name": "Heart",
+            "artist": "削除 (Violin : Katali)",
+            "pack": "ongeki_append_1",
+            "anotherName": {}
+        }
+    ],
+    "aidrew": [
+        {
+            "name": "Ai Drew",
+            "artist": "Feryquitous",
+            "pack": "ongeki_append_1",
+            "anotherName": {}
+        }
+    ],
+    "fluffyflash": [
+        {
+            "name": "FLUFFY FLASH",
+            "artist": "Kobaryo",
+            "pack": "ongeki_append_1",
+            "anotherName": {}
+        }
+    ],
+    "goodbyemerry": [
+        {
+            "name": "Good bye, Merry-Go-Round.",
+            "artist": "Yooh",
+            "pack": "ongeki_append_1",
+            "anotherName": {}
+        }
+    ],
+    "lamia": [
+        {
+            "name": "LAMIA",
+            "artist": "BlackY",
+            "pack": "ongeki_append_1",
+            "anotherName": {}
+        }
+    ],
+    "freemyself": [
+        {
+            "name": "Free Myself",
+            "artist": "lapix feat. mami",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "cocorocosmetic": [
+        {
+            "name": "cocoro*cosmetic",
+            "artist": "KOTONOHOUSE",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "capella": [
+        {
+            "name": "Capella",
+            "artist": "ARForest",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "dialnote": [
+        {
+            "name": "Dialnote",
+            "artist": "七草くりむ",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "tsukinimurakumo": [
+        {
+            "name": "Tsuki ni Murakumo, Hana ni Kaze",
+            "artist": "幽閉サテライト",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "mantis": [
+        {
+            "name": "MANTIS (Arcaea Ultra-Bloodrush VIP)",
+            "artist": "Akira Complex feat. kiraku",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "worldfragments": [
+        {
+            "name": "World Fragments III(radio edit)",
+            "artist": "xi",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "astrawalkthrough": [
+        {
+            "name": "Astra walkthrough",
+            "artist": "paraoka",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "chronicle": [
+        {
+            "name": "Chronicle",
+            "artist": "Lime",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "nullapophenia": [
+        {
+            "name": "NULL APOPHENIA",
+            "artist": "N²",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "crimsonthrone": [
+        {
+            "name": "Crimson Throne",
+            "artist": "Dimier√Lisb",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "manicjeer": [
+        {
+            "name": "Manic Jeer",
+            "artist": "ルゼ",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "hiirogekka": [
+        {
+            "name": "Hiiro Gekka, Kyoushou no Zetsu (nayuta 2017 ver.)",
+            "artist": "nayuta x 黒鳥(EastNewSound)",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "letsrock": [
+        {
+            "name": "Let's Rock (Arcaea mix)",
+            "artist": "ikaruga_nex vs FALCHiON",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "cycles": [
+        {
+            "name": "CYCLES",
+            "artist": "Masayoshi Minoshima feat. 綾倉盟",
+            "pack": "maimai_append_1",
+            "anotherName": {}
+        }
+    ],
+    "maxrage": [
+        {
+            "name": "MAXRAGE",
+            "artist": "EBIMAYO",
+            "pack": "maimai_append_1",
+            "anotherName": {}
+        }
+    ],
+    "infinity": [
+        {
+            "name": "[X]",
+            "artist": "Blacklolita",
+            "pack": "maimai_append_1",
+            "anotherName": {}
+        }
+    ],
+    "temptation": [
+        {
+            "name": "TEmPTaTiON",
+            "artist": "かねこちはる",
+            "pack": "maimai_append_1",
+            "anotherName": {}
+        }
+    ],
+    "primitivelights": [
+        {
+            "name": "PRIMITIVE LIGHTS",
+            "artist": "TAG",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "cosmopop": [
+        {
+            "name": "Cosmo Pop Funclub",
+            "artist": "ナユタン星人",
+            "pack": "chunithm_append_2",
+            "anotherName": {}
+        }
+    ],
+    "impact": [
+        {
+            "name": "IMPACT",
+            "artist": "USAO feat. 光吉猛修",
+            "pack": "chunithm_append_2",
+            "anotherName": {}
+        }
+    ],
+    "genesischunithm": [
+        {
+            "name": "Genesis",
+            "artist": "Morrigan feat.Lily",
+            "pack": "chunithm_append_2",
+            "anotherName": {}
+        }
+    ],
+    "trrricksters": [
+        {
+            "name": "Trrricksters!!",
+            "artist": "s-don vs. 翡乃イスカ",
+            "pack": "chunithm_append_2",
+            "anotherName": {}
+        }
+    ],
+    "spidersthread": [
+        {
+            "name": "Spider's Thread",
+            "artist": "きくお×cosMo＠暴走P feat.影縫英",
+            "pack": "chunithm_append_2",
+            "anotherName": {}
+        }
+    ],
+    "lostemotion": [
+        {
+            "name": "Lost Emotion feat. nomico",
+            "artist": "Masayoshi Minoshima(ALR)",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "gimmick": [
+        {
+            "name": "GIMMICK",
+            "artist": "Ms.Sill",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "thesurvivor": [
+        {
+            "name": "The Survivor (Game Edit)",
+            "artist": "Taishi",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "newyorkbackraise": [
+        {
+            "name": "New York Back Raise",
+            "artist": "saaa + kei_iwata + stuv + わかどり",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "galacticlove": [
+        {
+            "name": "Galactic Love",
+            "artist": "La prière",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "lawlesspoint": [
+        {
+            "name": "Lawless Point",
+            "artist": "La prière",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "lostintheabyss": [
+        {
+            "name": "Lost in the Abyss",
+            "artist": "FELT",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "hybris": [
+        {
+            "name": "Hybris (The one who shattered)",
+            "artist": "qfeileadh feat.のあ",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "tothemilkyway": [
+        {
+            "name": "To the Milky Way",
+            "artist": "黒魔",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "internetyamero": [
+        {
+            "name": "INTERNET YAMERO",
+            "artist": "Aiobahn feat. KOTOKO",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "bulletwaiting": [
+        {
+            "name": "Bullet Waiting for Me (James Landino remix)",
+            "artist": "Nikki Simmons",
+            "pack": "cytusii",
+            "anotherName": {}
+        }
+    ],
+    "devillicsphere": [
+        {
+            "name": "Devillic Sphere",
+            "artist": "3R2",
+            "pack": "cytusii",
+            "anotherName": {}
+        }
+    ],
+    "lucidtraveler": [
+        {
+            "name": "Lucid Traveler",
+            "artist": "Akira Complex vs 3R2",
+            "pack": "cytusii",
+            "anotherName": {}
+        }
+    ],
+    "chaos": [
+        {
+            "name": "CHAOS",
+            "artist": "Æsir",
+            "pack": "cytusii",
+            "anotherName": {}
+        }
+    ],
+    "usedtobe": [
+        {
+            "name": "Used to be",
+            "artist": "KIVΛ",
+            "pack": "cytusii",
+            "anotherName": {}
+        }
+    ],
+    "ultimatetaste": [
+        {
+            "name": "Ultimate taste",
+            "artist": "ぱらどっと",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "syuten": [
+        {
+            "name": "syūten",
+            "artist": "Apo11o\"COLLAPSAR\"program ft. 大瀬良あい",
+            "pack": "cytusii_append_1",
+            "anotherName": {}
+        }
+    ],
+    "drg": [
+        {
+            "name": "DRG",
+            "artist": "onoken",
+            "pack": "cytusii_append_1",
+            "anotherName": {}
+        }
+    ],
+    "nnglooms": [
+        {
+            "name": "99 Glooms",
+            "artist": "Sta",
+            "pack": "cytusii_append_1",
+            "anotherName": {}
+        }
+    ],
+    "ii": [
+        {
+            "name": " ͟͝͞Ⅱ́̕ ",
+            "artist": "Cytus",
+            "pack": "cytusii_append_1",
+            "anotherName": {}
+        }
+    ],
+    "magnolia": [
+        {
+            "name": "Magnolia",
+            "artist": "M2U Vocal by Guriri",
+            "pack": "cytusii_append_1",
+            "anotherName": {}
+        }
+    ],
+    "sacrifice": [
+        {
+            "name": "SACRIFICE feat. ayame",
+            "artist": "Masayoshi Minoshima(ALR)",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "rgb": [
+        {
+            "name": "RGB",
+            "artist": "MEMODEMO X AQUASINE",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "waitfordawn": [
+        {
+            "name": "WAIT FOR DAWN",
+            "artist": "U-ske feat. 棗いつき",
+            "pack": "eden",
+            "anotherName": {}
+        }
+    ],
+    "ravenspride": [
+        {
+            "name": "Raven's Pride",
+            "artist": "みーに feat. はらもりよしな",
+            "pack": "eden",
+            "anotherName": {}
+        }
+    ],
+    "riseoftheworld": [
+        {
+            "name": "Rise of the World",
+            "artist": "cosMo＠暴走P",
+            "pack": "eden",
+            "anotherName": {}
+        }
+    ],
+    "unknownlevels": [
+        {
+            "name": "UNKNOWN LEVELS",
+            "artist": "Yuta Imai",
+            "pack": "eden",
+            "anotherName": {}
+        }
+    ],
+    "abstrusedilemma": [
+        {
+            "name": "Abstruse Dilemma",
+            "artist": "Ashrount vs. 打打だいず",
+            "pack": "eden",
+            "anotherName": {}
+        }
+    ],
+    "matenrou": [
+        {
+            "name": "Kanjou no Matenrou ～Arr.Demetori",
+            "artist": "Demetori",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "tothefurthestdream": [
+        {
+            "name": "To the Furthest Dream",
+            "artist": "ii/night feat. 綺良雪",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "remindthesouls": [
+        {
+            "name": "Remind the Souls (Short Version)",
+            "artist": "Nhato",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "dynitikos": [
+        {
+            "name": "Dynitikós",
+            "artist": "Prower",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "amekagura": [
+        {
+            "name": "Amekagura",
+            "artist": "荒谷サトル",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "bbkkbkk": [
+        {
+            "name": "B.B.K.K.B.K.K.",
+            "artist": "nora2r",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "primevaltexture": [
+        {
+            "name": "Primeval Texture",
+            "artist": "くるぶっこちゃん",
+            "pack": "eden_append_1",
+            "anotherName": {}
+        }
+    ],
+    "technicolour": [
+        {
+            "name": "Technicolour",
+            "artist": "Maozon",
+            "pack": "eden_append_1",
+            "anotherName": {}
+        }
+    ],
+    "logos": [
+        {
+            "name": "Logos",
+            "artist": "polysha feat. 高城みよ",
+            "pack": "eden_append_1",
+            "anotherName": {}
+        }
+    ],
+    "egoeimi": [
+        {
+            "name": "Ego Eimi",
+            "artist": "BlackY feat. Risa Yuzuki",
+            "pack": "eden_append_1",
+            "anotherName": {}
+        }
+    ],
+    "arghena": [
+        {
+            "name": "Arghena",
+            "artist": "Feryquitous vs Laur",
+            "pack": "eden_append_1",
+            "anotherName": {}
+        }
+    ],
+    "fantasy": [
+        {
+            "name": "FANTA5Y",
+            "artist": "Moon Jelly & YUKIYANAGI",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "transientspace": [
+        {
+            "name": "Transient Space",
+            "artist": "sleepless, Gardens, aspect",
+            "pack": "eden_append_2",
+            "anotherName": {}
+        }
+    ],
+    "namelesspassion": [
+        {
+            "name": "Nameless Passion",
+            "artist": "天束 feat.Sennzai",
+            "pack": "eden_append_2",
+            "anotherName": {}
+        }
+    ],
+    "teravolt": [
+        {
+            "name": "TeraVolt",
+            "artist": "Katali",
+            "pack": "eden_append_2",
+            "anotherName": {}
+        }
+    ],
+    "stratoliner": [
+        {
+            "name": "Stratoliner",
+            "artist": "C-Show",
+            "pack": "wacca_append_1",
+            "anotherName": {}
+        }
+    ],
+    "ouverture": [
+        {
+            "name": "Ouvertüre",
+            "artist": "USAO & DJ Genki feat. ルーン(CV:河瀬茉希)",
+            "pack": "wacca_append_1",
+            "anotherName": {}
+        }
+    ],
+    "xtreme": [
+        {
+            "name": "XTREME",
+            "artist": "USAO",
+            "pack": "wacca_append_1",
+            "anotherName": {}
+        }
+    ],
+    "edenwacca": [
+        {
+            "name": "eden",
+            "artist": "\"漆黒\"の堕天使《Gram》†Versus†\"聖刻\"の熾天使《Gram》",
+            "pack": "wacca_append_1",
+            "anotherName": {}
+        }
+    ],
+    "metamysteria": [
+        {
+            "name": "Meta-Mysteria",
+            "artist": "DJ Noriken",
+            "pack": "wacca_append_1",
+            "anotherName": {}
+        }
+    ],
+    "aloneandlorn": [
+        {
+            "name": "Alone & Lorn",
+            "artist": "Ponchi♪ feat.はぁち",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "wishuponasnow": [
+        {
+            "name": "Wish Upon a Snow",
+            "artist": "打打だいず",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "overdrive": [
+        {
+            "name": "Kanbu de Tomatte Sugu Tokeru",
+            "artist": "ARM＋夕野ヨシミ (IOSYS) feat. miko",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "felys": [
+        {
+            "name": "felys final remix",
+            "artist": "onoken",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "onandon": [
+        {
+            "name": "On And On!! feat. Jenga",
+            "artist": "ETIA.",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "lightmyway": [
+        {
+            "name": "LIVHT MY WΔY",
+            "artist": "かめりあ feat. STΔRLIVHT",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "hotarubinoyuki": [
+        {
+            "name": "Hotarubi no Yuki",
+            "artist": "Endorfin.",
+            "pack": "omatsuri",
+            "anotherName": {}
+        }
+    ],
+    "theformula": [
+        {
+            "name": "The Formula",
+            "artist": "Junk",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "lunarossa": [
+        {
+            "name": "Luna Rossa",
+            "artist": "r0y",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "jingle": [
+        {
+            "name": "Jingle",
+            "artist": "DJ Noriken",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "innocence": [
+        {
+            "name": "Innocence",
+            "artist": "Powerless feat. Sennzai",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "ionostream": [
+        {
+            "name": "IONOSTREAM",
+            "artist": "Tatsh",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "alephzero": [
+        {
+            "name": "Aleph-0",
+            "artist": "LeaF",
+            "pack": "extend_2",
+            "anotherName": {}
+        }
+    ],
+    "masqueradelegion": [
+        {
+            "name": "Masquerade Legion",
+            "artist": "Srav3R & DJ Noriken",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "kyorenromance": [
+        {
+            "name": "KYOREN ROMANCE",
+            "artist": "REDALiCE vs DJ Myosuke feat. DELUTAYA",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "qovat": [
+        {
+            "name": "Qovat",
+            "artist": "owl＊tree",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "hellohell": [
+        {
+            "name": "HELLOHELL",
+            "artist": "暁Records",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "ichirin": [
+        {
+            "name": "〇、",
+            "artist": "Kolaa & 熊子",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "awakeninruins": [
+        {
+            "name": "Awaken In Ruins",
+            "artist": "Supa7onyz",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "morningloom": [
+        {
+            "name": "MORNINGLOOM",
+            "artist": "saaa",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "lethalvoltage": [
+        {
+            "name": "Lethal Voltage",
+            "artist": "siqlo",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "mirinae": [
+        {
+            "name": "MIRINAE",
+            "artist": "TAK × Zekk",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "ultradiaxon": [
+        {
+            "name": "ultradiaxon-N3",
+            "artist": "nitro (lowiro)",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "leaveallbehind": [
+        {
+            "name": "Leave All Behind",
+            "artist": "rider",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "distortedfate": [
+        {
+            "name": "Distorted Fate",
+            "artist": "Sakuzyo",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "floatingworld": [
+        {
+            "name": "Floating World",
+            "artist": "baker feat. botan",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "chromafill": [
+        {
+            "name": "Chromafill",
+            "artist": "ていぬ",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "desive": [
+        {
+            "name": "Désive",
+            "artist": "MisomyL",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "epicurus": [
+        {
+            "name": "Hidden Rainbows of Epicurus",
+            "artist": "SYNC.ART'S feat.Misato",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "tasogare": [
+        {
+            "name": "Twilight Concerto",
+            "artist": "Scarlette",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "oldschoolsalvage": [
+        {
+            "name": "Old School Salvage",
+            "artist": "DJ SHARPNEL",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "beautifuldreamer": [
+        {
+            "name": "Beautiful Dreamer",
+            "artist": "M-Project",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "backtobasics": [
+        {
+            "name": "Back to Basics",
+            "artist": "m1dy",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "stargateextreme": [
+        {
+            "name": "STARGATE EXTREME",
+            "artist": "KARUT",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "signof": [
+        {
+            "name": "Sign of \"10.5km\"",
+            "artist": "渡部恭久",
+            "pack": "groovecoaster_append_1",
+            "anotherName": {}
+        }
+    ],
+    "temptationgc": [
+        {
+            "name": "10pt8ion",
+            "artist": "Lite Show Magic",
+            "pack": "groovecoaster_append_1",
+            "anotherName": {}
+        }
+    ],
+    "blackmind": [
+        {
+            "name": "Black MInD",
+            "artist": "COSIO",
+            "pack": "groovecoaster_append_1",
+            "anotherName": {}
+        }
+    ],
+    "hypervision": [
+        {
+            "name": "HYPER VISION",
+            "artist": "VOLTA",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "distortionhuman": [
+        {
+            "name": "Distortion Human",
+            "artist": "DJ Myosuke & KAJI",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "shrink": [
+        {
+            "name": "shrink",
+            "artist": "Shohei Tsuchiya(ZUNTATA)",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "invain": [
+        {
+            "name": "In Vain",
+            "artist": "ryhki",
+            "pack": "nihil",
+            "anotherName": {}
+        }
+    ],
+    "hypnotize": [
+        {
+            "name": "Hypnotize",
+            "artist": "rejection",
+            "pack": "nihil",
+            "anotherName": {}
+        }
+    ],
+    "ashenboundary": [
+        {
+            "name": "Ashen 6oundary",
+            "artist": "YUKIYANAGI",
+            "pack": "nihil",
+            "anotherName": {}
+        }
+    ],
+    "judgement": [
+        {
+            "name": "Judgement",
+            "artist": "Tatsunoshin",
+            "pack": "nihil",
+            "anotherName": {}
+        }
+    ],
+    "alterego": [
+        {
+            "name": "ALTER EGO",
+            "artist": "Yuta Imai vs Qlarabelle",
+            "pack": "nihil",
+            "anotherName": {}
+        }
+    ],
+    "epitaxy": [
+        {
+            "name": "epitaxy",
+            "artist": "Camellia",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "waltzforlorelei": [
+        {
+            "name": "Waltz for Lorelei",
+            "artist": "Sobrem & 庭師",
+            "pack": "rotaeno",
+            "anotherName": {}
+        }
+    ],
+    "dualdoom": [
+        {
+            "name": "Dual Doom Deathmatch",
+            "artist": "Kobaryo vs HyuN",
+            "pack": "rotaeno",
+            "anotherName": {}
+        }
+    ],
+    "invertedworld": [
+        {
+            "name": "Inverted World",
+            "artist": "ARForest",
+            "pack": "rotaeno",
+            "anotherName": {}
+        }
+    ],
+    "mvurbd": [
+        {
+            "name": "MVURBD",
+            "artist": "ETIA.",
+            "pack": "rotaeno",
+            "anotherName": {}
+        }
+    ],
+    "vulcanus": [
+        {
+            "name": "Vulcānus",
+            "artist": "Team Grimoire vs Aoi",
+            "pack": "rotaeno",
+            "anotherName": {}
+        }
+    ],
+    "rainofconflict": [
+        {
+            "name": "Rain of Conflict in a Radiant Abyss",
+            "artist": "ak+q",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "saintorsinner": [
+        {
+            "name": "Saint or Sinner",
+            "artist": "crayvxn",
+            "pack": "prelude",
+            "anotherName": {}
+        }
+    ],
+    "hailstone": [
+        {
+            "name": "Hailstone",
+            "artist": "Kazki Misora",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "furetemitai": [
+        {
+            "name": "FURETE-MITAI",
+            "artist": "みきとP",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "gensounosatellite": [
+        {
+            "name": "Gensou no Satellite",
+            "artist": "豚乙女",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "prayer": [
+        {
+            "name": "Prayer",
+            "artist": "qfeileadh&レゾナンスもえこ",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "crimsonquartz": [
+        {
+            "name": "Crimson Quartz",
+            "artist": "DiGiTAL WiNG with 空音",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "thirdsun": [
+        {
+            "name": "Third Sun",
+            "artist": "Ash Astral",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "spiritdauntless": [
+        {
+            "name": "Spirit of the Dauntless",
+            "artist": "KO3 & Relect",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "diesirae": [
+        {
+            "name": "Dies irae",
+            "artist": "お月さま交響曲",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "astralexe": [
+        {
+            "name": "astral.exe",
+            "artist": "Synzak & Laxeno57",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "liftoff": [
+        {
+            "name": "LiftOff",
+            "artist": "MAYA AKAI",
+            "pack": "ongeki_append_2",
+            "anotherName": {}
+        }
+    ],
+    "superambulance": [
+        {
+            "name": "SUPER AMBULANCE",
+            "artist": "AJURIKA",
+            "pack": "ongeki_append_2",
+            "anotherName": {}
+        }
+    ],
+    "dontfightmusic": [
+        {
+            "name": "Don't Fight The Music",
+            "artist": "黒魔",
+            "pack": "ongeki_append_2",
+            "anotherName": {}
+        }
+    ],
+    "andrevivemelody": [
+        {
+            "name": "And Revive The Melody",
+            "artist": "黒魔",
+            "pack": "ongeki_append_2",
+            "anotherName": {}
+        }
+    ],
+    "swansong": [
+        {
+            "name": "Swan Song",
+            "artist": "void (Mournfinale)",
+            "pack": "lephon",
+            "anotherName": {}
+        }
+    ],
+    "renegade": [
+        {
+            "name": "Renegade",
+            "artist": "sky_delta",
+            "pack": "lephon",
+            "anotherName": {}
+        }
+    ],
+    "raysofremnant": [
+        {
+            "name": "Rays of Remnant",
+            "artist": "May × Felysrator",
+            "pack": "lephon",
+            "anotherName": {}
+        }
+    ],
+    "breachoffaith": [
+        {
+            "name": "Breach of Faith",
+            "artist": "Supire feat.eili",
+            "pack": "lephon",
+            "anotherName": {}
+        }
+    ],
+    "lamentrain": [
+        {
+            "name": "Lament Rain",
+            "artist": "Ashrount vs. 打打だいず",
+            "pack": "lephon",
+            "anotherName": {}
+        }
+    ],
+    "designant": [
+        {
+            "name": "Designant.",
+            "artist": "Designant",
+            "pack": "lephon",
+            "anotherName": {}
+        }
+    ],
+    "astralquant": [
+        {
+            "name": "Astral Quantization",
+            "artist": "Dj Grimoire",
+            "pack": "lephon",
+            "anotherName": {}
+        }
+    ],
+    "ignition": [
+        {
+            "name": "Ignition",
+            "artist": "パソコン音楽クラブ",
+            "pack": "chunithm_append_3",
+            "anotherName": {}
+        }
+    ],
+    "blazingair": [
+        {
+            "name": "BlazinG AIR",
+            "artist": "kanone",
+            "pack": "chunithm_append_3",
+            "anotherName": {}
+        }
+    ],
+    "eightem": [
+        {
+            "name": "8-EM",
+            "artist": "Sampling Masters AYA",
+            "pack": "chunithm_append_3",
+            "anotherName": {}
+        }
+    ],
+    "daat": [
+        {
+            "name": "DA'AT -The First Seeker of Souls-",
+            "artist": "水野健治 VS 大国奏音",
+            "pack": "chunithm_append_3",
+            "anotherName": {}
+        }
+    ],
+    "breakbreak": [
+        {
+            "name": "BREaK! BREaK! BREaK!",
+            "artist": "HiTECH NINJA vs Cranky",
+            "pack": "maimai_append_2",
+            "anotherName": {}
+        }
+    ],
+    "straightintolights": [
+        {
+            "name": "Straight into the lights",
+            "artist": "Cosmograph",
+            "pack": "maimai_append_2",
+            "anotherName": {}
+        }
+    ],
+    "virtus": [
+        {
+            "name": "ViRTUS",
+            "artist": "Hiro",
+            "pack": "maimai_append_2",
+            "anotherName": {}
+        }
+    ],
+    "yomibitoshirazu": [
+        {
+            "name": "yomibito_shirazu",
+            "artist": "Limonène (サノカモメ+月島春果)",
+            "pack": "maimai_append_2",
+            "anotherName": {}
+        }
+    ],
+    "aethercrest": [
+        {
+            "name": "Aether Crest: Astral",
+            "artist": "void (Mournfinale) × 水野健治",
+            "pack": "chunithm_append_3",
+            "anotherName": {}
+        }
+    ],
+    "heartache": [
+        {
+            "name": "Heartache",
+            "artist": "Toby Fox",
+            "pack": "undertale",
+            "anotherName": {}
+        }
+    ],
+    "deathbyglamour": [
+        {
+            "name": "Death By Glamour",
+            "artist": "Toby Fox",
+            "pack": "undertale",
+            "anotherName": {}
+        }
+    ],
+    "yourbestnightmare": [
+        {
+            "name": "Your Best Nightmare",
+            "artist": "Toby Fox",
+            "pack": "undertale",
+            "anotherName": {}
+        }
+    ],
+    "lastgoodbye": [
+        {
+            "name": "Last Goodbye",
+            "artist": "Toby Fox",
+            "pack": "undertale",
+            "anotherName": {}
+        }
+    ],
+    "megalovania": [
+        {
+            "name": "MEGALOVANIA",
+            "artist": "Toby Fox",
+            "pack": "undertale",
+            "anotherName": {}
+        }
+    ],
+    "megalovaniarmx": [
+        {
+            "name": "MEGALOVANIA (Camellia Remix)",
+            "artist": "Camellia",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "placebobattler": [
+        {
+            "name": "Placebo♥Battler",
+            "artist": "OSTER project",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "blackmirror": [
+        {
+            "name": "Black Mirror on the Wall",
+            "artist": "暁Records",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "shinchoku": [
+        {
+            "name": "Shinchoku Doudesuka?",
+            "artist": "sumijun feat. ななひら",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "trpno": [
+        {
+            "name": "TRPNO",
+            "artist": "Nauts",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "tau": [
+        {
+            "name": "τ (tau)",
+            "artist": "Wooden",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "dullblade": [
+        {
+            "name": "Dull Blade",
+            "artist": "stuv",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "wontbackdown": [
+        {
+            "name": "Won't Back Down",
+            "artist": "Pure 100% / KASA",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "dontdie": [
+        {
+            "name": "Don't Die",
+            "artist": "Paul Bazooka",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "ladymadestar": [
+        {
+            "name": "Ladymade Star",
+            "artist": "ESTi",
+            "pack": "djmax",
+            "anotherName": {}
+        }
+    ],
+    "endmoonlight": [
+        {
+            "name": "End of The Moonlight",
+            "artist": "Forte Escape",
+            "pack": "djmax",
+            "anotherName": {}
+        }
+    ],
+    "uad": [
+        {
+            "name": "U.A.D",
+            "artist": "HAYAKO",
+            "pack": "djmax",
+            "anotherName": {}
+        }
+    ],
+    "oblivion": [
+        {
+            "name": "OBLIVION",
+            "artist": "ESTi",
+            "pack": "djmax",
+            "anotherName": {}
+        }
+    ],
+    "nightmare": [
+        {
+            "name": "Nightmare",
+            "artist": "M2U",
+            "pack": "djmax",
+            "anotherName": {}
+        }
+    ],
+    "tictactoe": [
+        {
+            "name": "Tic! Tac! Toe!",
+            "artist": "TAK x Corbin",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "satisfaction": [
+        {
+            "name": "SATISFACTION",
+            "artist": "P*Light & DJ Noriken feat. KMNZ",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "someday": [
+        {
+            "name": "Someday",
+            "artist": "NieN",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "miles": [
+        {
+            "name": "Miles",
+            "artist": "Electronic Boutique",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "iwantyou": [
+        {
+            "name": "I want You",
+            "artist": "Lin-G",
+            "pack": "djmax_append_1",
+            "anotherName": {}
+        }
+    ],
+    "syriana": [
+        {
+            "name": "Syriana",
+            "artist": "BEXTER",
+            "pack": "djmax_append_1",
+            "anotherName": {}
+        }
+    ],
+    "liar": [
+        {
+            "name": "Liar",
+            "artist": "zts",
+            "pack": "djmax_append_1",
+            "anotherName": {}
+        }
+    ],
+    "blythe": [
+        {
+            "name": "BlythE",
+            "artist": "M2U",
+            "pack": "djmax_append_1",
+            "anotherName": {}
+        }
+    ],
+    "wereallgonnadie": [
+        {
+            "name": "We're All Gonna Die",
+            "artist": "Paul Bazooka",
+            "pack": "djmax_append_1",
+            "anotherName": {}
+        }
+    ],
+    "dematerialized": [
+        {
+            "name": "Dematerialized",
+            "artist": "In Love With A Ghost",
+            "pack": "base",
+            "anotherName": {}
+        }
+    ],
+    "seethelights": [
+        {
+            "name": "See the Lights!",
+            "artist": "polysha feat. しろさきあや",
+            "pack": "anima",
+            "anotherName": {}
+        }
+    ],
+    "scarletlunar": [
+        {
+            "name": "Scarlet Lunar Empress",
+            "artist": "technoplanet feat. 夕月ティア",
+            "pack": "anima",
+            "anotherName": {}
+        }
+    ],
+    "dualdependency": [
+        {
+            "name": "Dual Dependency",
+            "artist": "seatrus",
+            "pack": "anima",
+            "anotherName": {}
+        }
+    ],
+    "lilly": [
+        {
+            "name": "Lilly",
+            "artist": "Juggernaut.",
+            "pack": "anima",
+            "anotherName": {}
+        }
+    ],
+    "extradimensional": [
+        {
+            "name": "Extradimensional Cosmic Phenomenon",
+            "artist": "TAKIO feat. つぐ",
+            "pack": "anima",
+            "anotherName": {}
+        }
+    ],
+    "disintegration": [
+        {
+            "name": "disintegration",
+            "artist": "ひゅ〜ぶ",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "factorder": [
+        {
+            "name": "Factorder",
+            "artist": "瀬名 feat. 梨雛",
+            "pack": "anima_append_1",
+            "anotherName": {}
+        }
+    ],
+    "incompleteone": [
+        {
+            "name": "incomplete the one",
+            "artist": "Halv feat.Kuroa*",
+            "pack": "anima_append_1",
+            "anotherName": {}
+        }
+    ],
+    "chaosblast": [
+        {
+            "name": "CHAOSBLAST",
+            "artist": "QURELESS + 柚子花",
+            "pack": "anima_append_1",
+            "anotherName": {}
+        }
+    ],
+    "welcomequeen": [
+        {
+            "name": "Welcome, Queen of Fiction.",
+            "artist": "打打だいず",
+            "pack": "anima_append_1",
+            "anotherName": {}
+        }
+    ],
+    "altergate": [
+        {
+            "name": "AlterGate",
+            "artist": "MisoilePunch♪ ~タケノコ添え~",
+            "pack": "anima_append_1",
+            "anotherName": {}
+        }
+    ],
+    "acheron": [
+        {
+            "name": "Acheron",
+            "artist": "KARUT",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "eternitybreak": [
+        {
+            "name": "Eternity Break",
+            "artist": "Puru",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "rostpagegene": [
+        {
+            "name": "ROST PAGE GENE",
+            "artist": "MYUKKE.",
+            "pack": "extend_3",
+            "anotherName": {}
+        }
+    ],
+    "violaillyria": [
+        {
+            "name": "Viola Illyria",
+            "artist": "Kolaa",
+            "pack": "eclipse",
+            "anotherName": {}
+        }
+    ],
+    "vainspire": [
+        {
+            "name": "Vainspire",
+            "artist": "satella",
+            "pack": "eclipse",
+            "anotherName": {}
+        }
+    ],
+    "nowayback": [
+        {
+            "name": "No Way Back",
+            "artist": "Nhato",
+            "pack": "eclipse",
+            "anotherName": {}
+        }
+    ],
+    "andorxor": [
+        {
+            "name": "ANDORXOR",
+            "artist": "Sobrem",
+            "pack": "eclipse",
+            "anotherName": {}
+        }
+    ],
+    "undyingmacula": [
+        {
+            "name": "Undying Macula",
+            "artist": "Ashrount",
+            "pack": "eclipse",
+            "anotherName": {}
+        }
+    ],
+    "awakening": [
+        {
+            "name": "Wake in Hour",
+            "artist": "有村京悟 feat.July",
+            "pack": "extend_4",
+            "anotherName": {}
+        }
+    ],
+    "mod": [
+        {
+            "name": "mod",
+            "artist": "kalsoer",
+            "pack": "extend_4",
+            "anotherName": {}
+        }
+    ],
+    "particle": [
+        {
+            "name": "Particle",
+            "artist": "Lime / Kankitsu",
+            "pack": "extend_4",
+            "anotherName": {}
+        }
+    ],
+    "paradoxpalette": [
+        {
+            "name": "Paradox Palette",
+            "artist": "Aethoro",
+            "pack": "extend_4",
+            "anotherName": {}
+        }
+    ],
+    "xxium": [
+        {
+            "name": "Xxium and Purple haze",
+            "artist": "D.watt",
+            "pack": "extend_4",
+            "anotherName": {}
+        }
+    ],
+    "angelsboundary": [
+        {
+            "name": "Angel's Boundary",
+            "artist": "MEMODEMO",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "xterfusion": [
+        {
+            "name": "Xterfusion",
+            "artist": "REDALiCE × t+pazolite",
+            "pack": "single",
+            "anotherName": {}
+        }
+    ],
+    "infinitedim": [
+        {
+            "name": "INFINITE DIMENSION",
+            "artist": "DJ Noriken × P*Light",
+            "pack": "nextstage",
+            "anotherName": {}
+        }
+    ],
+    "incarnator": [
+        {
+            "name": "INCARNATOR₀₀",
+            "artist": "Silentroom × N²",
+            "pack": "nextstage",
+            "anotherName": {}
+        }
+    ],
+    "zephyrlast": [
+        {
+            "name": "zephyrlasting",
+            "artist": "s-don × nitro (lowiro)",
+            "pack": "nextstage",
+            "anotherName": {}
+        }
+    ],
+    "marenyx": [
+        {
+            "name": "MARENYX",
+            "artist": "BlackY × Aoi",
+            "pack": "nextstage",
+            "anotherName": {}
+        }
+    ],
+    "codeoblivion": [
+        {
+            "name": "Code: Oblivion",
+            "artist": "Kobaryo × Gram",
+            "pack": "nextstage",
+            "anotherName": {}
+        }
+    ],
+    "azalea": [
+        {
+            "name": "ΛZΛLEΛ",
+            "artist": "ak+q × onoken",
+            "pack": "nextstage",
+            "anotherName": {}
+        }
+    ]
+}

@@ -20,9 +20,9 @@ const menuItems = [
     label: 'Arcaea', 
     icon: 'fa-handshake',
     children: [
-      { id: 'arcaea-home', label: 'Arcaea首页', icon: 'fa-gamepad' },
+      { id: 'arcaea-home', label: '定数表', icon: 'fa-gamepad' },
       { id: 'arcaea-songs', label: 'Songlist生成器', icon: 'fa-music' },
-      { id: 'arcaea-settings', label: 'Arcaea设置', icon: 'fa-gear' }
+      { id: 'arcaea-settings', label: 'STEP计算', icon: 'fa-gear' }
     ]
   },
   { id: 'settings', label: '设置', icon: 'fa-gear' },
