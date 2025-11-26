@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from "vue";
-import SonglistEditor from './components/SonglistEditor.vue';
+import SonglistEditor from './Page-components/SonglistEditor.vue';
 
 const isSidebarOpen = ref(false);
 const activeItem = ref("home");

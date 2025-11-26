@@ -23,9 +23,7 @@ dist-ssr
 *.sln
 *.sw?
 
-# ChartConstant files
-src/ChartConstant/check_id_correspondence.py
-src/ChartConstant/example.json
-src/ChartConstant/process_arcade_data.py
-src/ChartConstant/songlist.json
-src/ChartConstant/assets/
+# ChartConstant files0
+src/Page-ChartConstant/example.json
+src/Page-ChartConstant/songlist.json
+src/Page-ChartConstant/assets/

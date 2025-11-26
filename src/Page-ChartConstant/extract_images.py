@@ -2,9 +2,12 @@ import os
 import shutil
 import sys
 
-# 设置源目录和目标目录
-source_base_dir = r'd:\MusicGameToolBox\src\ChartConstant\assets\songs'
-dest_dir = r'd:\MusicGameToolBox\src\ChartConstant\img'
+# 获取当前脚本所在目录
+script_dir = os.path.dirname(os.path.abspath(__file__))
+
+# 设置源目录和目标目录（使用相对路径）
+source_base_dir = os.path.join(script_dir, 'assets', 'songs')
+dest_dir = os.path.join(script_dir, 'img')
 
 # 确保目标目录存在
 os.makedirs(dest_dir, exist_ok=True)
