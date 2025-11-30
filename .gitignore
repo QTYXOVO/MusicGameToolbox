@@ -7,14 +7,31 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Dependencies
 node_modules
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Production
 dist
 dist-ssr
 *.local
 
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
 .idea
 .DS_Store
 *.suo
@@ -23,7 +40,54 @@ dist-ssr
 *.sln
 *.sw?
 
-# ChartConstant files0
-src/Page-ChartConstant/example.json
-src/Page-ChartConstant/songlist.json
-src/Page-ChartConstant/assets/
+# OS generated files
+Thumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Cache directories
+.cache
+.parcel-cache
+.next
+.nuxt
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
+.tern-port
+
+# Package manager lock files (keep only one, uncomment others if needed)
+# yarn.lock
+# pnpm-lock.yaml
+
+# TypeScript
+*.tsbuildinfo
+
+# ChartConstant files
+/src/pages/chart-constant/songlist.json
+/src/pages/chart-constant/example.json
+/src/pages/chart-constant/extract_images.py
+/src/pages/chart-constant/process_arcade_data.py
+/src/pages/chart-constant/check_id_correspondence.py
+/src/pages/chart-constant/assets/
+
+# Tauri
+/src-tauri/target
+/src-tauri/Cargo.lock
+/src-tauri/gen
+SDK-Path.txt
+qtyx-release-key.keystore
+src/Page-ChartConstant/check_id_correspondence.py
+src/Page-ChartConstant/extract_images.py
+src/Page-ChartConstant/process_arcade_data.py

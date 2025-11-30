@@ -1,106 +1,96 @@
 <script setup lang="ts">
-import { ref } from "vue";
-import SonglistEditor from './Page-components/SonglistEditor.vue';
+import { ref, computed } from "vue";
+import SonglistEditor from './pages/songlist-editor/SonglistEditor.vue';
+import ChartConstantQuery from './pages/chart-constant/ChartConstantQuery.vue';
 
-const isSidebarOpen = ref(false);
+// 类型定义
+interface MenuItem {
+  id: string;
+  label: string;
+  icon: string;
+  color: string;
+  children?: MenuItem[];
+}
+
+// 响应式状态
+const isMenuOpen = ref(false);
 const activeItem = ref("home");
+const expandedMenu = ref<string | null>(null); // 用于控制子菜单展开状态
 
-const toggleSidebar = () => {
-  isSidebarOpen.value = !isSidebarOpen.value;
-  // 当折叠主菜单时，同时折叠所有已展开的子菜单
-  if (!isSidebarOpen.value) {
-    expandedMenus.value = [];
-  }
-};
-
-const menuItems = [
-  { id: 'home', label: '首页', icon: 'fa-home' },
+// 菜单数据
+const menuItems: MenuItem[] = [
+  { id: 'home', label: '首页', icon: 'fa-home', color: '#6366f1' },
+  { id: 'settings', label: '设置', icon: 'fa-gear', color: '#ef4444' },
   { 
-    id: 'greet', 
+    id: 'arcaea', 
     label: 'Arcaea', 
-    icon: 'fa-handshake',
+    icon: 'fa-music',
+    color: '#ec4899',
     children: [
-      { id: 'arcaea-home', label: '定数表', icon: 'fa-gamepad' },
-      { id: 'arcaea-songs', label: 'Songlist生成器', icon: 'fa-music' },
-      { id: 'arcaea-settings', label: 'STEP计算', icon: 'fa-gear' }
+      { id: 'arcaea-home', label: '定数表', icon: 'fa-chart-line', color: '#10b981' },
+      { id: 'arcaea-songs', label: 'Songlist生成器', icon: 'fa-list-check', color: '#f59e0b' },
+      { id: 'arcaea-settings', label: 'STEP计算', icon: 'fa-calculator', color: '#3b82f6' }
     ]
   },
-  { id: 'settings', label: '设置', icon: 'fa-gear' },
-  { id: 'about', label: '关于', icon: 'fa-circle-info' }
+  { id: 'about', label: '关于', icon: 'fa-circle-info', color: '#8b5cf6' }
 ];
 
-const expandedMenus = ref<string[]>([]);
-
-const toggleMenu = (menuId: string) => {
-  const index = expandedMenus.value.indexOf(menuId);
-  if (index > -1) {
-    expandedMenus.value.splice(index, 1);
-  } else {
-    expandedMenus.value.push(menuId);
+// 切换菜单显示/隐藏
+const toggleMenu = () => {
+  isMenuOpen.value = !isMenuOpen.value;
+  if (!isMenuOpen.value) {
+    expandedMenu.value = null; // 关闭菜单时收起所有子菜单
   }
 };
 
-const isMenuExpanded = (menuId: string) => {
-  return expandedMenus.value.includes(menuId);
+// 切换子菜单展开/折叠
+const toggleSubMenu = (menuId: string) => {
+  expandedMenu.value = expandedMenu.value === menuId ? null : menuId;
 };
 
-const handleMenuItemClick = (item: any) => {
-  // 如果主菜单处于折叠状态且点击的是有子菜单的菜单项，同时展开主菜单和子菜单
-  if (!isSidebarOpen.value && item.children) {
-    toggleSidebar();
-    toggleMenu(item.id); // 移除延迟，直接展开子菜单
-  } else {
-    // 正常处理点击事件
-    item.children ? toggleMenu(item.id) : activeItem.value = item.id;
-  }
+// 处理菜单项点击
+const handleMenuClick = (itemId: string) => {
+  activeItem.value = itemId;
+  isMenuOpen.value = false;
 };
+
+// 检查菜单项是否为当前活动项
+const isActive = (itemId: string) => {
+  return activeItem.value === itemId;
+};
+
+// 检查是否有子菜单是活动项
+const hasActiveChild = (menu: MenuItem) => {
+  return menu.children?.some(child => isActive(child.id)) || false;
+};
+
+// 计算当前活动页标题
+const activeTitle = computed(() => {
+  const activeMenuItem = menuItems.find(item => 
+    isActive(item.id) || (item.children && item.children.some(child => isActive(child.id)))
+  );
+  
+  if (activeMenuItem?.children) {
+    const activeChild = activeMenuItem.children.find(child => isActive(child.id));
+    return activeChild?.label || 'Music Game Toolbox';
+  }
+  
+  return menuItems.find(item => isActive(item.id))?.label || 'MusicGameToolbox';
+});
 </script>
 
 <template>
   <div class="app-container">
-    <aside :class="['sidebar', isSidebarOpen ? '' : 'sidebar-closed']">
-      <header class="sidebar-header">
-        <h2>菜单</h2>
-        <button class="sidebar-toggle" @click="toggleSidebar">
-          <i v-if="isSidebarOpen" class="fas fa-chevron-left"></i>
-          <i v-else class="fas fa-chevron-right"></i>
-        </button>
-      </header>
-      
-      <nav class="sidebar-nav">
-        <ul>
-          <li v-for="item in menuItems" :key="item.id">
-            <div 
-              :class="['sidebar-item', { active: activeItem === item.id || (item.children && item.children.some(child => activeItem === child.id)) }]"
-              @click="handleMenuItemClick(item)"
-            >
-              <i :class="['sidebar-icon', 'fas', item.icon]"></i>
-              <span class="sidebar-text">{{ item.label }}</span>
-              <i v-if="item.children" :class="['sidebar-submenu-toggle', 'fas', isMenuExpanded(item.id) ? 'fa-chevron-down' : 'fa-chevron-right']"></i>
-            </div>
-            
-            <!-- 子菜单 -->
-            <ul v-if="item.children" :class="['sidebar-submenu', { show: isMenuExpanded(item.id) }]">
-              <li v-for="child in item.children" :key="child.id">
-                <div 
-                  :class="['sidebar-item', 'sidebar-subitem', { active: activeItem === child.id }]"
-                  @click="activeItem = child.id"
-                >
-                  <i :class="['sidebar-icon', 'fas', child.icon]"></i>
-                  <span class="sidebar-text">{{ child.label }}</span>
-                </div>
-              </li>
-            </ul>
-          </li>
-        </ul>
-      </nav>
-    </aside>
+    <!-- 顶部导航栏 -->
+    <header class="top-nav">
+      <button class="menu-toggle" @click="toggleMenu">
+        <i class="fas fa-bars"></i>
+      </button>
+      <h1>{{ activeTitle }}</h1>
+    </header>
     
     <!-- 主内容区 -->
     <main class="main-content">
-      <div class="content-header">
-        <h1>Welcome to Tauri + Vue</h1>
-      </div>
       
       <div class="content-body">
         <Transition name="fade-slide" mode="out-in">
@@ -114,7 +104,7 @@ const handleMenuItemClick = (item: any) => {
                   <img src="/tauri.svg" class="logo tauri" alt="Tauri logo" />
                 </a>
                 <a href="https://vuejs.org/" target="_blank">
-                  <img src="./assets/vue.svg" class="logo vue" alt="Vue logo" />
+                  <img src="/vite.svg" class="logo vue" alt="Vue logo" />
                 </a>
               </div>
               <p>Click on the Tauri, Vite, and Vue logos to learn more.</p>
@@ -132,8 +122,7 @@ const handleMenuItemClick = (item: any) => {
             
             <!-- Arcaea子菜单页面 -->
             <div v-else-if="activeItem === 'arcaea-home'">
-              <h2>Arcaea首页</h2>
-              <p>欢迎来到Arcaea工具箱，这里是Arcaea游戏相关功能的主页面。</p>
+              <ChartConstantQuery />
             </div>
             
             <div v-else-if="activeItem === 'arcaea-songs'">
@@ -148,210 +137,126 @@ const handleMenuItemClick = (item: any) => {
         </Transition>
       </div>
     </main>
+    
+    <!-- 全屏菜单 -->
+    <Transition name="menu-fade">
+      <div v-if="isMenuOpen" class="metro-menu-overlay" @click="toggleMenu"></div>
+    </Transition>
+    <Transition name="menu-slide">
+      <div v-if="isMenuOpen" class="metro-menu">
+        <div class="metro-menu-header">
+          <h2>Music Game Toolbox</h2>
+          <div class="menu-actions">
+            <button class="menu-close" @click="toggleMenu">
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+        </div>
+        <!-- 列表式菜单 -->
+        <div class="menu-list">
+          <!-- 一级菜单项 -->
+          <div 
+            v-for="item in menuItems" 
+            :key="item.id" 
+            class="menu-item-container"
+          >
+            <!-- 一级菜单按钮 -->
+            <div 
+              class="menu-item"
+              :class="{ 'menu-item-active': isActive(item.id) || hasActiveChild(item) }"
+              :style="{ backgroundColor: item.color }"
+              @click="item.children ? toggleSubMenu(item.id) : handleMenuClick(item.id)"
+            >
+              <div class="menu-item-content">
+                <i :class="['fas', item.icon]"></i>
+                <span>{{ item.label }}</span>
+              </div>
+              <!-- 子菜单展开指示器 -->
+              <i 
+                v-if="item.children" 
+                class="fas" 
+                :class="expandedMenu === item.id ? 'fa-chevron-down' : 'fa-chevron-right'"
+              ></i>
+            </div>
+            
+            <!-- 子菜单 -->
+            <div 
+              v-if="item.children && expandedMenu === item.id" 
+              class="submenu"
+            >
+              <div 
+                v-for="child in item.children" 
+                :key="child.id"
+                class="submenu-item"
+                :class="{ 'submenu-item-active': isActive(child.id) }"
+                :style="{ backgroundColor: child.color }"
+                @click="handleMenuClick(child.id)"
+              >
+                <i :class="['fas', child.icon]"></i>
+                <span>{{ child.label }}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </Transition>
   </div>
 </template>
 
 <style scoped>
 .app-container {
   display: flex;
+  flex-direction: column;
   height: 100vh;
   width: 100%;
   overflow: hidden;
+  position: relative;
+  /* 刘海屏安全区域适配 */
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+  box-sizing: border-box;
 }
 
-/* 侧边栏样式 */
-.sidebar {
-  width: 250px;
-  background-color: #1e1e1e;
-  color: white;
-  display: flex;
-  flex-direction: column;
-  transition: width 0.3s ease;
-  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
-  z-index: 100;
-  overflow: hidden;
-}
-
-.sidebar-closed {
-  width: 70px;
-}
-
-.sidebar-header {
+/* 顶部导航栏 */
+.top-nav {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding: 0.8rem;
-  background-color: #2d2d2d;
-  border-bottom: 1px solid #3d3d3d;
-  position: relative;
+  padding: 0 1.5rem;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  height: 60px;
+  /* 刘海屏安全区域适配 */
+  padding-top: env(safe-area-inset-top, 0px);
+  box-sizing: border-box;
 }
 
-.sidebar-header h2 {
-  margin: 0;
-  font-size: 1.2rem;
-  font-weight: 600;
-  transition: opacity 0.3s ease, transform 0.3s ease, width 0.3s ease;
-  opacity: 1;
-  transform: translateX(0);
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-
-.sidebar-closed .sidebar-header h2 {
-  opacity: 0;
-  transform: translateX(-10px);
-  pointer-events: none;
-  flex-shrink: 0;
-  width: 0;
-  margin: 0;
-  position: absolute;
-  left: 0.8rem;
-}
-
-.sidebar-toggle {
+.menu-toggle {
   background: none;
   border: none;
-  color: white;
-  font-size: 1.1rem;
+  font-size: 1.5rem;
   cursor: pointer;
-  padding: 0.4rem;
+  color: var(--primary-color);
+  margin-right: 1rem;
+  padding: 0.5rem;
   border-radius: 4px;
-  transition: background-color 0.2s, transform 0.3s ease;
-  min-width: 24px;
-  text-align: center;
+  transition: all 0.25s ease;
+  z-index: 11;
   position: relative;
-  z-index: 1;
-  transition-delay: 0s;
 }
 
-.sidebar-closed .sidebar-toggle {
-  transform: translateX(-50%);
-  left: 50%;
-}
-
-.sidebar-toggle:hover {
-  background-color: #3d3d3d;
-}
-
-.sidebar-nav {
-  flex: 1;
-  padding: 1rem 0;
-}
-
-.sidebar-nav ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.sidebar-item {
-  display: flex;
-  align-items: center;
-  padding: 0.8rem 1rem;
-  cursor: pointer;
-  transition: background-color 0.2s;
-  border-left: 3px solid transparent;
-  min-height: 40px;
-  box-sizing: border-box;
-}
-
-.sidebar-item:hover {
-  background-color: #2d2d2d;
-}
-
-.sidebar-item.active {
-  background-color: #3d3d3d;
-}
-
-/* 父菜单项激活时显示主题色边框 */
-.sidebar-item.active:not(.sidebar-subitem) {
-  border-left-color: var(--primary-color);
+.menu-toggle:hover {
   background-color: rgba(99, 102, 241, 0.1);
+  transform: scale(1.1);
 }
 
-/* 子菜单项激活时显示次要主题色边框 */
-.sidebar-subitem.active {
-  border-left-color: var(--secondary-color);
-  background-color: rgba(236, 72, 153, 0.1);
-}
-
-.sidebar-icon {
-  font-size: 1.2rem;
-  margin-right: 0.8rem;
-  transition: margin-right 0.3s ease;
-  min-width: 20px;
-  text-align: center;
-}
-
-.sidebar-closed .sidebar-icon {
-  margin-right: 0;
-}
-
-.sidebar-text {
-  font-size: 0.9rem;
-  transition: opacity 0.3s ease, transform 0.3s ease;
-  opacity: 1;
-  transform: translateX(0);
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-
-.sidebar-submenu {
-  list-style: none;
-  padding: 0;
+.top-nav h1 {
   margin: 0;
-  background-color: #1a1a1a;
-  padding-left: 1rem;
-  max-height: 0;
-  overflow: hidden;
-  opacity: 0;
-  transform: translateY(-10px);
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--text-color);
   transition: all 0.3s ease;
-}
-
-.sidebar-submenu.show {
-  max-height: 200px; /* 足够容纳子菜单的高度 */
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.sidebar-subitem {
-  padding-left: 2rem !important;
-  font-size: 0.85rem;
-}
-
-.sidebar-submenu-toggle {
-  margin-left: auto;
-  font-size: 0.8rem;
-  transition: transform 0.3s ease;
-}
-
-.sidebar-item {
-  display: flex;
-  align-items: center;
-  padding: 0.8rem 1rem;
-  cursor: pointer;
-  transition: background-color 0.2s;
-  border-left: 3px solid transparent;
-  min-height: 40px;
-  box-sizing: border-box;
-  width: 100%;
-}
-
-.sidebar-closed .sidebar-text {
-  opacity: 0;
-
-  transform: translateX(-10px);
-  pointer-events: none;
-}
-
-.sidebar-footer {
-  padding: 1rem;
-  background-color: #2d2d2d;
-  border-top: 1px solid #3d3d3d;
-  font-size: 0.8rem;
-  color: #aaa;
-  text-align: center;
 }
 
 /* 主内容区样式 */
@@ -362,18 +267,7 @@ const handleMenuItemClick = (item: any) => {
   overflow: auto;
   background-color: var(--bg-color, #f6f6f6);
   color: var(--text-color, #0f0f0f);
-}
-
-.content-header {
-  padding: 1.5rem;
-  background-color: white;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-}
-
-.content-header h1 {
-  margin: 0;
-  font-size: 1.8rem;
-  font-weight: 600;
+  z-index: 1;
 }
 
 .content-body {
@@ -382,14 +276,234 @@ const handleMenuItemClick = (item: any) => {
   overflow: auto;
 }
 
+/* Metro菜单样式 */
+.metro-menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 100;
+}
+
+.metro-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #f6f6f6;
+  z-index: 101;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  color: #0f0f0f;
+  /* 刘海屏安全区域适配 */
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+  box-sizing: border-box;
+}
+
+/* 菜单过渡动画 */
+.menu-fade-enter-active,
+.menu-fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+
+.menu-fade-enter-from,
+.menu-fade-leave-to {
+  opacity: 0;
+}
+
+.menu-slide-enter-active,
+.menu-slide-leave-active {
+  transition: transform 0.3s ease;
+}
+
+.menu-slide-enter-from {
+  transform: translateY(100%);
+}
+
+.menu-slide-leave-to {
+  transform: translateY(100%);
+}
+
+.metro-menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 102;
+  /* 刘海屏安全区域适配 */
+  padding-top: calc(1rem + env(safe-area-inset-top, 0px));
+  box-sizing: border-box;
+}
+
+.metro-menu-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.menu-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.menu-close {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--error-color);
+  padding: 0.5rem;
+  border-radius: 4px;
+  transition: all 0.25s ease;
+}
+
+.menu-close:hover {
+  background-color: rgba(239, 68, 68, 0.1);
+  transform: scale(1.1);
+}
+
+/* 列表式菜单样式 */
+.menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.5rem;
+  max-width: 400px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* 菜单项容器 */
+.menu-item-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* 一级菜单项 */
+.menu-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.menu-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.menu-item-active {
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.menu-item-content {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.menu-item i {
+  font-size: 1.5rem;
+}
+
+.menu-item span {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* 子菜单样式 */
+.submenu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-left: 1rem;
+}
+
+/* 子菜单项 */
+.submenu-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 1.2rem;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.submenu-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.submenu-item-active {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transform: translateX(3px);
+}
+
+.submenu-item i {
+  font-size: 1.2rem;
+}
+
+.submenu-item span {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* 动画效果 */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
 /* 深色模式适配 */
 @media (prefers-color-scheme: dark) {
-  .main-content {
-    background-color: var(--bg-color, #2f2f2f);
-    color: var(--text-color, #f6f6f6);
+  .top-nav {
+    background-color: #3d3d3d;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
   }
   
   .content-header {
+    background-color: #3d3d3d;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+  
+  .metro-menu {
+    background-color: var(--bg-color, #2f2f2f);
+  }
+  
+  .metro-menu-header {
     background-color: #3d3d3d;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
   }
@@ -397,21 +511,69 @@ const handleMenuItemClick = (item: any) => {
 
 /* 响应式设计 */
 @media (max-width: 768px) {
-  .sidebar {
-    position: fixed;
-    height: 100vh;
+  .top-nav {
+    padding: 0 1rem;
   }
   
-  .sidebar-closed {
-    transform: translateX(-100%);
+  .top-nav h1 {
+    font-size: 1.2rem;
+  }
+  
+  .metro-tiles {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+  
+  .metro-tile-subgroup {
+    grid-template-columns: repeat(2, 1fr);
   }
   
   .content-body {
     padding: 1rem;
   }
+  
+  /* 菜单响应式样式 */
+  .menu-list {
+    padding: 1rem;
+    max-width: 100%;
+    width: 100%;
+  }
+  
+  .menu-item {
+    padding: 0.8rem 1.2rem;
+    border-radius: 6px;
+  }
+  
+  .menu-item-content {
+    gap: 0.8rem;
+  }
+  
+  .menu-item i {
+    font-size: 1.2rem;
+  }
+  
+  .menu-item span {
+    font-size: 1rem;
+  }
+  
+  .submenu {
+    padding-left: 0.5rem;
+  }
+  
+  .submenu-item {
+    padding: 0.6rem 1rem;
+  }
+  
+  .submenu-item i {
+    font-size: 1rem;
+  }
+  
+  .submenu-item span {
+    font-size: 0.9rem;
+  }
 }
 
-/* 菜单切换动画样式 */
+/* 页面切换动画样式 */
 .fade-slide-enter-active,
 .fade-slide-leave-active {
   transition: all 0.3s ease;
@@ -419,12 +581,12 @@ const handleMenuItemClick = (item: any) => {
 
 .fade-slide-enter-from {
   opacity: 0;
-  transform: translateX(20px);
+  transform: translateY(20px);
 }
 
 .fade-slide-leave-to {
   opacity: 0;
-  transform: translateX(-20px);
+  transform: translateY(-20px);
 }
 </style>
 
@@ -438,9 +600,6 @@ const handleMenuItemClick = (item: any) => {
   /* 基础颜色 */
   --text-color: #0f0f0f;
   --bg-color: #f6f6f6;
-  --sidebar-bg: #1e1e1e;
-  --sidebar-hover: #2d2d2d;
-  --sidebar-active: #3d3d3d;
   
   /* 主题色 */
   --primary-color: #6366f1; /* 主色调 - 靛蓝 */
@@ -473,6 +632,10 @@ body {
   overflow: hidden;
 }
 
+h2 {
+  color: white;
+}
+
 /* 复用原有样式 */
 .logo {
   height: 6em;
@@ -499,68 +662,10 @@ body {
   margin-bottom: 1.5rem;
 }
 
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-
-a:hover {
-  color: #535bf2;
-}
-
-input,
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  color: var(--text-color, #0f0f0f);
-  background-color: white;
-  transition: border-color 0.25s;
-  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.2);
-}
-
-button {
-  cursor: pointer;
-}
-
-button {
-  transition: all 0.25s ease;
-}
-
-button:hover {
-  border-color: var(--primary-color);
-  background-color: rgba(99, 102, 241, 0.1);
-  transform: translateY(-1px);
-  box-shadow: var(--shadow-md);
-}
-
-button:active {
-  border-color: var(--primary-color);
-  background-color: rgba(99, 102, 241, 0.2);
-  transform: translateY(0);
-  box-shadow: var(--shadow-sm);
-}
-
-input,
-button {
-  outline: none;
-}
-
-#greet-input {
-  margin-right: 5px;
-}
-
 @media (prefers-color-scheme: dark) {
   :root {
     --text-color: #f6f6f6;
     --bg-color: #2f2f2f;
-    --sidebar-bg: #1a1a1a;
-    --sidebar-hover: #2a2a2a;
-    --sidebar-active: #3a3a3a;
     
     /* 深色模式主题色 */
     --primary-color: #818cf8;
@@ -577,23 +682,6 @@ button {
     --shadow-sm: 0 2px 2px rgba(0, 0, 0, 0.3);
     --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.3);
     --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.3);
-  }
-
-  a:hover {
-    color: var(--primary-color);
-  }
-
-  input,
-  button {
-    color: #ffffff;
-    background-color: #1f2937;
-    border-color: var(--border-color);
-  }
-  button:hover {
-    border-color: var(--primary-color);
-  }
-  button:active {
-    background-color: #374151;
   }
 }
 </style>

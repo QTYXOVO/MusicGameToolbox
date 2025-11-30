@@ -1,5 +1,8 @@
 <script setup lang="ts">
-import { ref, onMounted } from 'vue';
+import { ref, onMounted, computed } from 'vue';
+
+// 定义常量
+const DIFFICULTY_NAMES = ['PST', 'PRS', 'FTR', 'BYD', 'ETR'] as const;
 
 // 定义数据结构
 interface LocalizedString {
@@ -71,6 +74,15 @@ const selectedSongIndex = ref(-1);
 const isLoading = ref(false);
 const errorMessage = ref('');
 const successMessage = ref('');
+const fileInputRef = ref<HTMLInputElement | null>(null);
+
+// 计算属性
+const selectedSong = computed(() => {
+  if (selectedSongIndex.value >= 0 && selectedSongIndex.value < songlist.value.songs.length) {
+    return songlist.value.songs[selectedSongIndex.value];
+  }
+  return null;
+});
 
 // 示例数据，根据example.txt生成
 const exampleSong: Song = {
@@ -180,8 +192,7 @@ const exportJson = () => {
     // 创建Blob对象
     const blob = new Blob([jsonString], { type: 'application/json;charset=utf-8;' });
     
-    // 直接使用navigator API下载文件（更现代的方法）
-    // 使用标准的文件下载方法
+    // 直接使用navigator API下载文件
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
@@ -218,12 +229,13 @@ const exportJson = () => {
 
 // 切换难度开关
 const toggleDifficulty = (ratingClass: number) => {
-  const song = songlist.value.songs[selectedSongIndex.value];
-  const existingIndex = song.difficulties.findIndex(d => d.ratingClass === ratingClass);
+  if (!selectedSong.value) return;
+  
+  const existingIndex = selectedSong.value.difficulties.findIndex(d => d.ratingClass === ratingClass);
   
   if (existingIndex > -1) {
     // 移除难度
-    song.difficulties.splice(existingIndex, 1);
+    selectedSong.value.difficulties.splice(existingIndex, 1);
   } else {
     // 添加新难度
     const newDifficulty: Difficulty = {
@@ -235,69 +247,75 @@ const toggleDifficulty = (ratingClass: number) => {
       legacy11: false,
       plusFingers: false
     };
-    song.difficulties.push(newDifficulty);
+    selectedSong.value.difficulties.push(newDifficulty);
     // 按ratingClass排序
-    song.difficulties.sort((a, b) => a.ratingClass - b.ratingClass);
+    selectedSong.value.difficulties.sort((a, b) => a.ratingClass - b.ratingClass);
   }
 };
 
-
-
-// 加载songlist
-const loadSonglist = () => {
-  // 创建隐藏的文件输入元素
-  const fileInput = document.createElement('input');
-  fileInput.type = 'file';
-  fileInput.accept = '.json';
-  
-  // 处理文件选择事件
-  fileInput.onchange = (event) => {
-    const file = (event.target as HTMLInputElement).files?.[0];
-    if (file) {
-      isLoading.value = true;
-      const reader = new FileReader();
-      
-      reader.onload = (e) => {
-        try {
-          const content = e.target?.result as string;
-          const loadedSonglist = JSON.parse(content);
-          
-          // 验证加载的数据格式
-          if (loadedSonglist && Array.isArray(loadedSonglist.songs)) {
-            songlist.value = loadedSonglist;
-            selectedSongIndex.value = songlist.value.songs.length > 0 ? 0 : -1;
-            isLoading.value = false;
-            successMessage.value = 'Songlist已成功加载';
-            setTimeout(() => {
-              successMessage.value = '';
-            }, 3000);
-          } else {
-            throw new Error('无效的songlist格式');
-          }
-        } catch (error) {
-          console.error('加载失败:', error);
+// 处理文件选择
+const handleFileChange = (event: Event) => {
+  const target = event.target as HTMLInputElement;
+  const file = target.files?.[0];
+  if (file) {
+    isLoading.value = true;
+    const reader = new FileReader();
+    
+    reader.onload = (e) => {
+      try {
+        const content = e.target?.result as string;
+        const loadedSonglist = JSON.parse(content);
+        
+        // 验证加载的数据格式
+        if (loadedSonglist && Array.isArray(loadedSonglist.songs)) {
+          songlist.value = loadedSonglist;
+          selectedSongIndex.value = songlist.value.songs.length > 0 ? 0 : -1;
           isLoading.value = false;
-          errorMessage.value = '加载失败：' + (error as Error).message;
+          successMessage.value = 'Songlist已成功加载';
           setTimeout(() => {
-            errorMessage.value = '';
+            successMessage.value = '';
           }, 3000);
+        } else {
+          throw new Error('无效的songlist格式');
         }
-      };
-      
-      reader.onerror = () => {
+      } catch (error) {
+        console.error('加载失败:', error);
         isLoading.value = false;
-        errorMessage.value = '文件读取失败';
+        errorMessage.value = '加载失败：' + (error as Error).message;
         setTimeout(() => {
           errorMessage.value = '';
         }, 3000);
-      };
-      
-      reader.readAsText(file, 'utf-8');
-    }
-  };
-  
+      }
+    };
+    
+    reader.onerror = () => {
+      isLoading.value = false;
+      errorMessage.value = '文件读取失败';
+      setTimeout(() => {
+        errorMessage.value = '';
+      }, 3000);
+    };
+    
+    reader.readAsText(file, 'utf-8');
+  }
+  // 重置文件输入，允许重复选择同一文件
+  if (target) {
+    target.value = '';
+  }
+};
+
+// 加载songlist
+const loadSonglist = () => {
+  // 创建文件输入元素（如果不存在）
+  if (!fileInputRef.value) {
+    const fileInput = document.createElement('input');
+    fileInput.type = 'file';
+    fileInput.accept = '.json';
+    fileInput.onchange = handleFileChange;
+    fileInputRef.value = fileInput;
+  }
   // 触发文件选择对话框
-  fileInput.click();
+  fileInputRef.value?.click();
 };
 </script>
 
@@ -349,8 +367,18 @@ const loadSonglist = () => {
         </div>
       </div>
       
+      <!-- 隐藏的文件输入 -->
+      <input 
+        type="file" 
+        ref="fileInputRef"
+        class="hidden-file-input"
+        accept=".json"
+        @change="handleFileChange"
+        style="display: none;"
+      />
+      
       <!-- 歌曲编辑区 -->
-      <div class="song-editor" v-if="selectedSongIndex >= 0">
+      <div class="song-editor" v-if="selectedSong">
         <h3>编辑歌曲</h3>
         <div class="editor-form">
           <div class="form-section">
@@ -358,41 +386,41 @@ const loadSonglist = () => {
             <div class="form-row">
               <div class="form-group">
                 <label>idx</label>
-                <input v-model.number="songlist.songs[selectedSongIndex].idx" type="number" />
+                <input v-model.number="selectedSong.idx" type="number" />
               </div>
               <div class="form-group">
                 <label>id</label>
-                <input v-model="songlist.songs[selectedSongIndex].id" type="text" />
+                <input v-model="selectedSong.id" type="text" />
               </div>
             </div>
             
             <div class="form-group">
               <label>英文标题</label>
-              <input v-model="songlist.songs[selectedSongIndex].title_localized.en" type="text" />
+              <input v-model="selectedSong.title_localized.en" type="text" />
             </div>
             
             <div class="form-group">
               <label>日文标题</label>
-              <input v-model="songlist.songs[selectedSongIndex].title_localized.ja" type="text" />
+              <input v-model="selectedSong.title_localized.ja" type="text" />
             </div>
             
             <div class="form-group">
               <label>中文标题</label>
-              <input v-model="songlist.songs[selectedSongIndex].title_localized['zh-Hans']" type="text" />
+              <input v-model="selectedSong.title_localized['zh-Hans']" type="text" />
             </div>
             
             <div class="form-row">
               <div class="form-group">
                 <label>艺术家</label>
-                <input v-model="songlist.songs[selectedSongIndex].artist" type="text" />
+                <input v-model="selectedSong.artist" type="text" />
               </div>
               <div class="form-group">
                 <label>bpm</label>
-                <input v-model="songlist.songs[selectedSongIndex].bpm" type="text" />
+                <input v-model="selectedSong.bpm" type="text" />
               </div>
               <div class="form-group">
                 <label>bpm_base</label>
-                <input v-model.number="songlist.songs[selectedSongIndex].bpm_base" type="number" step="0.1" />
+                <input v-model.number="selectedSong.bpm_base" type="number" step="0.1" />
               </div>
             </div>
           </div>
@@ -400,11 +428,11 @@ const loadSonglist = () => {
           <div class="form-section">
             <h4>难度开关</h4>
             <div class="difficulty-toggle-section">
-              <div v-for="(difficultyName, ratingClass) in ['PST', 'PRS', 'FTR', 'BYD', 'ETR']" :key="ratingClass" class="difficulty-toggle-item">
+              <div v-for="(difficultyName, ratingClass) in DIFFICULTY_NAMES" :key="ratingClass" class="difficulty-toggle-item">
                 <label class="difficulty-toggle">
                   <input 
                     type="checkbox" 
-                    :checked="songlist.songs[selectedSongIndex].difficulties.some(d => d.ratingClass === ratingClass)" 
+                    :checked="selectedSong.difficulties.some(d => d.ratingClass === ratingClass)" 
                     @change="toggleDifficulty(ratingClass)"
                   />
                   <span class="toggle-slider"></span>
@@ -416,10 +444,10 @@ const loadSonglist = () => {
           
           <div class="form-section">
             <h4>难度信息</h4>
-            <div v-for="(difficulty, diffIndex) in songlist.songs[selectedSongIndex].difficulties" :key="diffIndex" class="difficulty-item">
+            <div v-for="(difficulty, diffIndex) in selectedSong.difficulties" :key="diffIndex" class="difficulty-item">
               <div class="difficulty-header">
                 <h5>
-                  {{ ['PST', 'PRS', 'FTR', 'BYD', 'ETR'][difficulty.ratingClass] }} 
+                  {{ DIFFICULTY_NAMES[difficulty.ratingClass] }} 
                   难度
                 </h5>
               </div>

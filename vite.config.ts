@@ -14,16 +14,14 @@ export default defineConfig(async () => ({
   clearScreen: false,
   // 2. tauri expects a fixed port, fail if that port is not available
   server: {
-    port: 1420,
+    port: 8080, // Use a different port to avoid permission issues
     strictPort: true,
-    host: host || false,
-    hmr: host
-      ? {
-          protocol: "ws",
-          host,
-          port: 1421,
-        }
-      : undefined,
+    host: "0.0.0.0", // Listen on all addresses to allow access from local network
+    hmr: {
+      protocol: "ws",
+      host: "0.0.0.0",
+      port: 8084, // Use a different port for HMR
+    },
     watch: {
       // 3. tell vite to ignore watching `src-tauri`
       ignored: ["**/src-tauri/**"],
